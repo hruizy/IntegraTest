@@ -1,3 +1,1 @@
 * text=auto eol=lf
-version?inicial/** -text
-*.cmd text eol=crlf

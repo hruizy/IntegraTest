@@ -2,16 +2,11 @@
 
 Aplicación de estudio para el CFGS de Integración Social. Funciona sin conexión, sin cuentas y sin servidor: los datos se guardan en el navegador de cada persona. La interfaz está en catalán y castellano; el contenido, en catalán.
 
-| Carpeta | Contenido |
-|---|---|
-| `app/` | IntegraTest 3 |
-| `version inicial/` | IntegraTest 2.0.0, conservada como referencia |
-
 ## Dos ediciones
 
 | | Web instalable (PWA) | Archivo único |
 |---|---|---|
-| Archivo | `app/dist/` | `app/dist-portable/IntegraTest.html` |
+| Archivo | `dist/` | `dist-portable/IntegraTest.html` |
 | Uso | Se abre desde una dirección web y se instala en el móvil u ordenador | Se abre con doble clic, sin instalar nada |
 | Sin conexión | Sí, después de la primera visita | Siempre |
 
@@ -34,7 +29,6 @@ Haz una copia de vez en cuando: si borras los datos del navegador, se pierde lo 
 Requiere Node.js 22.12 o posterior.
 
 ```sh
-cd app
 npm install
 npm run dev            # servidor de desarrollo
 npm run build          # las dos ediciones
@@ -47,9 +41,13 @@ Tecnologías: React 19, TypeScript, Vite, Tailwind CSS 4, TanStack Router, Dexie
 
 ## Fichas no incluidas
 
-El directorio original tiene 216 fichas. **130 proceden de un recull sin licencia de redistribución identificada y no están en este repositorio.** Sin ellas, la aplicación compila y funciona con las 86 fichas propias. Tampoco están los dos archivos de la versión inicial que las contienen, por lo que esa versión no arranca desde una copia recién clonada y las pruebas que comparan con ella se omiten.
+El directorio original tiene 216 fichas. **130 proceden de un recull sin licencia de redistribución identificada y no están en este repositorio.** Sin ellas, la aplicación compila y funciona con las 86 fichas propias.
 
-Quien tenga las fichas solo debe colocar `recull.json` en `app/src/content/`. Para compilar sin ellas aunque el archivo exista: `INCLUDE_RECULL=0 npm run build`.
+Quien tenga las fichas solo debe colocar `recull.json` en `src/content/`. Para compilar sin ellas aunque el archivo exista: `INCLUDE_RECULL=0 npm run build`.
+
+## Versión inicial
+
+IntegraTest 2.0.0 no forma parte del repositorio. Las pruebas que comparan resultados con ella solo se ejecutan si existe la carpeta `../version inicial/`, junto a la del proyecto; si no, se omiten. `npm run content` también la necesita.
 
 ## Publicar la web
 
@@ -60,7 +58,7 @@ El flujo «Publica la web» de GitHub Actions **solo se ejecuta a mano**:
 
 ## Grupo clase en línea: bloqueado
 
-Todo lo que necesita base de datos (biblioteca de clase, invitaciones, tablón y descarga guiada de manuales) está desactivado a la espera de una decisión. El intercambio por archivo funciona. El código está en `app/supabase/` y se ha probado solo con Supabase en local (`npx supabase start` y `sh scripts/grup.sh`).
+Todo lo que necesita base de datos (biblioteca de clase, invitaciones, tablón y descarga guiada de manuales) está desactivado a la espera de una decisión. El intercambio por archivo funciona. El código está en `supabase/` y se ha probado solo con Supabase en local (`npx supabase start` y `sh scripts/grup.sh`).
 
 Para activarlo más adelante:
 
@@ -73,6 +71,6 @@ También queda por decidir la generación de preguntas con IA. Ahora se pueden c
 
 ## Fuentes y licencias
 
-- Fuentes del contenido: [`version inicial/FONTS.md`](version%20inicial/FONTS.md).
-- Bibliotecas, tipografías y diccionario de Softcatalà: [`app/public/llicencies.txt`](app/public/llicencies.txt). Se regenera con `npm run licenses`.
+- Fuentes del contenido: [`FONTS.md`](FONTS.md).
+- Bibliotecas, tipografías y diccionario de Softcatalà: [`public/llicencies.txt`](public/llicencies.txt). Se regenera con `npm run licenses`.
 - El código propio no tiene todavía una licencia asignada.
