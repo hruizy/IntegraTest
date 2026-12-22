@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@font-face {
+  font-family: "Figtree";
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bricolage";
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --bg: #f8f4ea;
+  --surface: #fffdf8;
+  --sunken: #f0ebde;
+  --ink: #17332e;
+  --soft: #51655f;
+  --line: #e3dccb;
+  --field: #8b988f;
+  --brand: #0f5b4f;
+  --brand-strong: #0b463d;
+  --on-brand: #ffffff;
+  --tint: #dfeee6;
+  --on-tint: #0f4a40;
+  --hero: #103f38;
+  --hero-2: #1b6357;
+  --logo: #103f38;
+  --scrim: rgb(11 31 27 / 0.55);
+  --lime: #d8f48a;
+  --peach: #fbd9c0;
+  --on-peach: #74391a;
+  --good: #dff2e2;
+  --on-good: #0d5135;
+  --bad: #fde3da;
+  --on-bad: #86291b;
+  --warn: #fdeecb;
+  --on-warn: #6b4407;
+  --danger: #a8351f;
+  --focus: #b4500f;
+}
+/* Fosc neutre: el verd oliva és només un accent (logotip, acció principal i enllaços). */
+.dark {
+  color-scheme: dark;
+  --bg: #0b0b0c;
+  --surface: #151516;
+  --sunken: #1f1f21;
+  --ink: #f1f0ed;
+  --soft: #aaa9a5;
+  --line: #2a2a2d;
+  --field: #7b7a7e;
+  --brand: #b3cc74;
+  --brand-strong: #c5dc8c;
+  --on-brand: #171c0b;
+  --tint: #29292c;
+  --on-tint: #f1f0ed;
+  --hero: #1a1a1c;
+  --hero-2: #262629;
+  --logo: #46572a;
+  --scrim: rgb(0 0 0 / 0.7);
+  --lime: #c3dc80;
+  --peach: #30251d;
+  --on-peach: #f2c9ab;
+  --good: #17261c;
+  --on-good: #a9dcb7;
+  --bad: #321b17;
+  --on-bad: #ffc1b0;
+  --warn: #2c2413;
+  --on-warn: #efd28c;
+  --danger: #f29a83;
+  --focus: #f7b27c;
+}
+
+@theme inline {
+  --font-sans: "Figtree", system-ui, sans-serif;
+  --font-display: "Bricolage", "Figtree", system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-field: var(--field);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-on-brand: var(--on-brand);
+  --color-tint: var(--tint);
+  --color-on-tint: var(--on-tint);
+  --color-hero: var(--hero);
+  --color-hero-2: var(--hero-2);
+  --color-logo: var(--logo);
+  --color-scrim: var(--scrim);
+  --color-lime: var(--lime);
+  --color-peach: var(--peach);
+  --color-on-peach: var(--on-peach);
+  --color-good: var(--good);
+  --color-on-good: var(--on-good);
+  --color-bad: var(--bad);
+  --color-on-bad: var(--on-bad);
+  --color-warn: var(--warn);
+  --color-on-warn: var(--on-warn);
+  --color-danger: var(--danger);
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  * { border-color: var(--line); }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+  }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.18; letter-spacing: -0.02em; text-wrap: balance; }
+  button, [role="button"], summary, label:has(input[type="checkbox"]) { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  main:focus { outline: none; }
+  ::selection { background: var(--lime); color: #17332e; }
+}
+
+@utility reading { white-space: pre-wrap; line-height: 1.7; max-width: 72ch; }
+@utility no-scrollbar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Editor de documents */
+.paper .tiptap { min-height: 60vh; outline: none; font-size: 12pt; line-height: 1.6; }
+.paper .tiptap > * + * { margin-top: 0.55em; }
+.paper h1 { font-size: 20pt; font-weight: 700; }
+.paper h2 { font-size: 16pt; font-weight: 700; margin-top: 1em; }
+.paper h3 { font-size: 14pt; font-weight: 650; }
+.paper ul { list-style: disc; padding-left: 1.5em; }
+.paper ol { list-style: decimal; padding-left: 1.5em; }
+.paper a { color: #0f5b4f; text-decoration: underline; }
+.paper img { max-width: 100%; height: auto; border-radius: 4px; }
+.paper img.ProseMirror-selectednode { outline: 3px solid #0f5b4f; }
+.paper table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.paper td, .paper th { border: 1px solid #91a69e; padding: 6px 8px; vertical-align: top; text-align: left; }
+.paper th { background: #eef4ef; font-weight: 700; }
+.paper .tableWrapper { overflow-x: auto; }
+@media screen and (width < 40rem) { .paper table { min-width: 28rem !important; } }
+.paper .selectedCell { background: #dfeee6; }
+.paper .is-editor-empty:first-child::before { content: attr(data-placeholder); color: #63776f; float: left; height: 0; pointer-events: none; }
+.paper .spell { text-decoration: underline wavy #be334a; text-underline-offset: 4px; }
+
+@keyframes cuddle { 35% { transform: rotate(-8deg) scale(1.05, 0.93); } 65% { transform: rotate(5deg) scale(0.98, 1.04); } }
+@keyframes heart { 0% { transform: scale(0.3); opacity: 0; } 35% { transform: scale(1.12); opacity: 1; } 100% { transform: translateY(-13px); opacity: 0; } }
+
+.print-only { display: none; }
+@media print {
+  @page { margin: 18mm; }
+  :root, .dark { color-scheme: light; --bg: #fff; --surface: #fff; --ink: #000; --soft: #333; --line: #bbb; }
+  body { background: #fff; }
+  .no-print, [data-sonner-toaster] { display: none !important; }
+  .print-only { display: block; }
+  article, tr, img { break-inside: avoid; }
+  .paper, .paper .tiptap { border: 0 !important; box-shadow: none !important; padding: 0 !important; min-height: 0; }
+  .paper .spell { text-decoration: none; }
+}
+/* Full solt: s’imprimeix sense la resta de la pantalla */
+@media print {
+  body:has(> .print-sheet) > :not(.print-sheet) { display: none !important; }
+}
+
+/* La Cali puja quan la pàgina té una barra d’accions a sota. */
+.cali { transition: translate 0.2s; }
+body:has([data-bar]) .cali { translate: 0 -4.75rem; }
+@media (width < 64rem) { body:has([data-bar]) .cali { display: none; } }

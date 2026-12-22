@@ -1,0 +1,25 @@
+{
+  "name": "IntegraTest · Integració Social",
+  "short_name": "IntegraTest",
+  "description": "Guies, tests i materials del grup de segon d’Integració Social.",
+  "id": "./",
+  "lang": "ca",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#123c38",
+  "background_color": "#f4f7f8",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

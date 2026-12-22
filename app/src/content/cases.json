@@ -1,0 +1,277 @@
+{
+ "cases": [
+  {
+   "id": "lloguer",
+   "place": "B",
+   "module": "0338",
+   "title": "El lloguer i el torn de tarda",
+   "story": "La Jana, de 42 anys, viu amb dos fills. Ha perdut la feina i no podrà pagar tot el lloguer aquest mes. Demana ajuda per buscar feina.",
+   "context": "Tinc una carta de la propietat sense obrir. El que més em preocupa és que hàgim de marxar. Puc treballar al matí.",
+   "support": "La meva germana pot recollir els nens dos dies a la setmana. Jo porto anys treballant en comerç.",
+   "risk": "Possible pèrdua de l’habitatge, ingressos insuficients i dificultats de conciliació. Cal aclarir terminis abans de prioritzar.",
+   "asset": "Experiència laboral i suport familiar parcial, subjecte a confirmació.",
+   "needs": [
+    "casa",
+    "diners",
+    "feina",
+    "familia"
+   ],
+   "tags": [
+    "W59",
+    "dona",
+    "infant"
+   ],
+   "goal": "Acordar una consulta d’habitatge aquesta setmana i registrar si ha estat possible contactar-hi.",
+   "change": "La cita d’habitatge coincideix amb una entrevista de feina."
+  },
+  {
+   "id": "autonomia",
+   "place": "P",
+   "module": "0342",
+   "title": "Tornar al centre de dia",
+   "story": "En Jaume, de 74 anys, ha deixat d’anar al centre de dia. La seva filla vol resoldre el transport. Ell vol participar en la decisió.",
+   "context": "Tinc la plaça. Em costa pujar a l’autobús ordinari i necessito ajuda per fer el trajecte.",
+   "support": "Sé fer servir el telèfon. Una veïna ha dit que em pot acompanyar a la primera visita, si ho acordem.",
+   "risk": "La barrera de transport pot reduir la participació. Confirma quina ajuda vol en Jaume.",
+   "asset": "Decisió pròpia, ús del telèfon i possible suport veïnal.",
+   "needs": [
+    "autonomia"
+   ],
+   "tags": [
+    "transport",
+    "gran"
+   ],
+   "goal": "Comparar dues alternatives de desplaçament amb en Jaume abans de divendres i anotar la seva preferència.",
+   "change": "La ruta de transport té llista d’espera."
+  },
+  {
+   "id": "itinerari",
+   "place": "T",
+   "module": "0338",
+   "title": "La primera feina de la Mar",
+   "story": "La Mar té 21 anys, una discapacitat reconeguda i poca experiència laboral. Vol una feina en una botiga. El seu entorn prefereix que faci un curs.",
+   "context": "Aprenc millor si veig les tasques pas a pas. Voldria provar una entrevista abans de decidir si faig el curs.",
+   "support": "He ajudat en una fira del poble. Em va anar bé tenir una llista de les tasques i una companya de referència.",
+   "risk": "Pressió de l’entorn i barreres en l’accés a l’entrevista. Evita decidir en nom de la Mar.",
+   "asset": "Preferències clares, experiència a la fira i suports que ja li han funcionat.",
+   "needs": [
+    "feina",
+    "estudi"
+   ],
+   "tags": [
+    "discap",
+    "jove"
+   ],
+   "goal": "Fer una entrevista simulada amb el suport escollit per la Mar en dues setmanes i revisar-ne dues tasques.",
+   "change": "La primera oferta té un horari incompatible amb el transport de tornada."
+  },
+  {
+   "id": "acollida",
+   "place": "L",
+   "module": "0337",
+   "title": "Arribar a un municipi nou",
+   "story": "En Samir s’ha traslladat a Lloret i ha perdut l’allotjament temporal. Demana on es pot dutxar, aprendre català i fer tràmits.",
+   "context": "No tinc un lloc estable per dormir aquesta nit. Voldria saber primer quin recurs em pot atendre avui.",
+   "support": "Puc llegir missatges curts en català. Tinc contacte amb un amic de la zona i m’agradaria tornar a estudiar.",
+   "risk": "La manca d’allotjament requereix una valoració immediata de necessitats. Un servei diürn no resol la pernoctació.",
+   "asset": "Contacte de confiança i motivació per continuar aprenent.",
+   "needs": [
+    "basic",
+    "casa",
+    "acollida",
+    "estudi"
+   ],
+   "tags": [
+    "W19",
+    "migrant"
+   ],
+   "goal": "Contactar avui amb Serveis Socials amb el seu acord i registrar si hi ha una resposta per a aquesta nit.",
+   "change": "El centre de dia requereix derivació i encara no hi ha una cita assignada."
+  }
+ ],
+ "templates": [
+  [
+   "Fitxa d’entrevista inicial",
+   [
+    "Motiu de la trobada i acord de participació",
+    "Demanda en paraules de la persona",
+    "Context, necessitats i suports",
+    "Preguntes obertes per aclarir",
+    "Acords i proper contacte"
+   ],
+   [
+    "Pregunta",
+    "Resposta",
+    "Aspecte pendent"
+   ]
+  ],
+  [
+   "Informe socioeducatiu",
+   [
+    "Finalitat i destinatari",
+    "Fonts i límits de la informació",
+    "Situació descrita",
+    "Valoració professional i factors de protecció",
+    "Proposta acordada",
+    "Seguiment"
+   ],
+   [
+    "Fet observat",
+    "Interpretació provisional",
+    "Font"
+   ]
+  ],
+  [
+   "Registre d’observació",
+   [
+    "Context, moment i objectiu",
+    "Criteris d’observació",
+    "Contrast posterior"
+   ],
+   [
+    "Hora",
+    "Conducta observable",
+    "Context",
+    "Interpretació a contrastar"
+   ]
+  ],
+  [
+   "Pla individualitzat d’intervenció",
+   [
+    "Punt de partida i prioritats",
+    "Objectius SMART",
+    "Suports i compromisos",
+    "Revisió amb la persona"
+   ],
+   [
+    "Objectiu",
+    "Acció",
+    "Responsable",
+    "Termini",
+    "Indicador"
+   ]
+  ],
+  [
+   "Genograma familiar",
+   [
+    "Codi fictici i llegenda de símbols",
+    "Generació dels avis i àvies",
+    "Generació intermèdia",
+    "Persona de referència, germans i descendents",
+    "Vincles significatius i canvis"
+   ],
+   [
+    "Codi A",
+    "Vincle amb B",
+    "Codi B",
+    "Convivència"
+   ]
+  ],
+  [
+   "Ecomapa de xarxes de suport",
+   [
+    "Persona o nucli al centre",
+    "Xarxa propera",
+    "Recursos comunitaris",
+    "Relacions a reforçar"
+   ],
+   [
+    "Agent",
+    "Suport",
+    "Direcció del vincle",
+    "Intensitat"
+   ]
+  ],
+  [
+   "Sociograma",
+   [
+    "Grup i pregunta de referència",
+    "Codis anònims",
+    "Vincles recíprocs i participació",
+    "Límits de la interpretació"
+   ],
+   [
+    "Origen",
+    "Destí",
+    "Tipus de relació",
+    "Reciprocitat"
+   ]
+  ],
+  [
+   "Matriu DAFO",
+   [
+    "Objectiu de l’anàlisi",
+    "Factors interns i externs",
+    "Estratègia que es prioritza"
+   ],
+   [
+    "Debilitats",
+    "Amenaces",
+    "Fortaleses",
+    "Oportunitats"
+   ]
+  ],
+  [
+   "Cronograma d’activitats",
+   [
+    "Període i fites",
+    "Responsables i dependències"
+   ],
+   [
+    "Activitat",
+    "Responsable",
+    "Inici",
+    "Final",
+    "Estat"
+   ]
+  ],
+  [
+   "Fitxa de derivació",
+   [
+    "Motiu i prioritat",
+    "Acord de la persona i abast de la informació",
+    "Servei receptor i canal autoritzat",
+    "Acció sol·licitada",
+    "Retorn i responsable"
+   ],
+   [
+    "Servei",
+    "Requisits",
+    "Primer contacte",
+    "Seguiment"
+   ]
+  ],
+  [
+   "Rúbrica d’avaluació",
+   [
+    "Activitat i evidències",
+    "Ponderació i criteris",
+    "Retorn formatiu"
+   ],
+   [
+    "Criteri",
+    "Inicial",
+    "En procés",
+    "Assolit",
+    "Evidència"
+   ]
+  ],
+  [
+   "Projecte social",
+   [
+    "Diagnosi participativa",
+    "Destinataris i objectius",
+    "Metodologia i accessibilitat",
+    "Activitats i recursos",
+    "Pressupost i calendari",
+    "Avaluació i retorn"
+   ],
+   [
+    "Acció",
+    "Cost",
+    "Responsable",
+    "Indicador"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+# Recull de recursos (130 fichas): sin permiso de redistribución confirmado.
+# Se queda en el equipo. No lo subas mientras el repositorio sea público.
+/app/src/content/recull.json
+/version inicial/web/recull.js
+/version inicial/IntegraTest.html
+
+node_modules/
+.env
+.env.*
+!.env.example
+.claude/
+Thumbs.db
+.DS_Store
