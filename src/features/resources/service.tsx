@@ -1,9 +1,8 @@
-import { CheckCheck, ClipboardCopy, ExternalLink, OctagonAlert, Pencil, Phone, Plus, Star, Trash2, Users } from 'lucide-react'
+import { CheckCheck, ClipboardCopy, ExternalLink, OctagonAlert, Pencil, Phone, Plus, Star, Trash2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { attempt, copy, date } from '@/app/lib'
-import { useGo } from '@/app/param'
 import { useRows, useStudy } from '@/app/study'
 import { Badge, Button, Callout, cn, Disclosure, Field, Input, Select, Textarea } from '@/components/ui/core'
 import { confirm, Dialog } from '@/components/ui/dialog'
@@ -11,8 +10,6 @@ import { db, one, put, remove, type ServiceMeta } from '@/data/db'
 import { zServiceContent } from '@/data/schemas'
 import { access, allServices, contactParts, entries, firstPhone, type LocalService, needs, people, plainText, REVIEWED, type Service, type ServiceContent, sourceLabel, towns, where } from '@/domain/resources'
 import { check, DAY, norm, uid } from '@/domain/text'
-import { setProposal } from '../classroom/proposal'
-import { remoteReady } from '../classroom/remote'
 import { togglePick, usePicked } from './selection'
 
 export const useServices = () => {
@@ -45,7 +42,6 @@ export function PickButton({ r, size = 'md' }: { r: Service; size?: 'sm' | 'md' 
 export function ServiceDialog({ id, onClose, onOpen, extra }: { id: string; onClose: () => void; onOpen?: (id: string) => void; extra?: (r: Service) => React.ReactNode }) {
   const { t } = useTranslation()
   const { pid } = useStudy()
-  const go = useGo()
   const all = useServices()
   const meta = useRows('serviceMeta')?.find((m) => m.id === id)
   const favorites = useRows('favorites')
@@ -73,10 +69,7 @@ export function ServiceDialog({ id, onClose, onOpen, extra }: { id: string; onCl
   if (mode === 'issue')
     return (
       <Dialog open onClose={() => setMode('view')} title={t('Què cal revisar?')} description={r.title}
-        footer={<>
-          {remoteReady && <Button onClick={() => attempt(() => { check(text.trim(), 'Escriu què cal revisar.'); setProposal({ kind: 'issue', content: { title: r.title, description: text.trim(), url: r.sources[0][1] } }); go('/estudi/classe', { proposta: '1' }) })}><Users />{t('Proposa-ho al grup')}</Button>}
-          <Button variant="primary" onClick={() => attempt(async () => { check(text.trim(), 'Escriu què cal revisar.'); await put('serviceMeta', pid, { ...meta, id, issue: text.trim() }); setMode('view') })}>{t('Anota-ho al meu perfil')}</Button>
-        </>}>
+        footer={<Button variant="primary" onClick={() => attempt(async () => { check(text.trim(), 'Escriu què cal revisar.'); await put('serviceMeta', pid, { ...meta, id, issue: text.trim() }); setMode('view') })}>{t('Anota-ho al meu perfil')}</Button>}>
         <Field label={t('Explica què ha canviat')} hint={t('Sense dades personals.')}>{(fid) => <Textarea id={fid} value={text} onChange={(e) => setText(e.target.value)} />}</Field>
       </Dialog>
     )
@@ -103,7 +96,6 @@ export function ServiceDialog({ id, onClose, onOpen, extra }: { id: string; onCl
         })}><CheckCheck />{t('Ho he comprovat')}</Button>
         {r.personal && <>
           <Button size="sm" onClick={() => setMode('edit')}><Pencil />{t('Edita')}</Button>
-          {remoteReady && <Button size="sm" onClick={() => { const { title, who, what, how, contact, town, via, people: p, needs: n, sources } = r; setProposal({ kind: 'service', content: { title, who, what, how, contact, town, via, people: p, needs: n, sources } }); go('/estudi/classe', { proposta: '1' }) }}><Users />{t('Proposa-la al grup')}</Button>}
           <Button size="sm" variant="danger" onClick={() => attempt(async () => {
             const row = await one('services', pid, id)
             await db.transaction('rw', [db.services, db.favorites, db.serviceMeta], async () => { await remove('services', pid, id); await remove('favorites', pid, id); await remove('serviceMeta', pid, id) })

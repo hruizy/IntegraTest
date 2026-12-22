@@ -1,19 +1,11 @@
 import { Link } from '@tanstack/react-router'
 import { ArrowLeft, Download, ExternalLink } from 'lucide-react'
-import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { attempt, downloadText } from '@/app/lib'
-import { useGo } from '@/app/param'
-import { useOnline } from '@/app/shell'
 import { useStudy } from '@/app/study'
 import { Badge, Button, Callout, DataTable, Disclosure, PageHeader } from '@/components/ui/core'
-import { confirm } from '@/components/ui/dialog'
 import { SOURCES } from '@/domain/content'
-import { extract } from '@/domain/extract'
 import { check } from '@/domain/text'
-import { account } from '../classroom/actions'
-import { fetchManual, getCode, remoteReady } from '../classroom/remote'
-import { setDraft } from '../library/actions'
 import { SourceRef } from '../library/reader'
 
 const LEGAL = [6, 7, 8, 9, 11, 31]
@@ -21,20 +13,6 @@ const CONSULT = [0, 2, 3, 11, 30, 31]
 export default function Sources() {
   const { t } = useTranslation()
   const study = useStudy()
-  const go = useGo()
-  const online = useOnline()
-  const member = !!account(study)
-  const [busy, setBusy] = useState('')
-  const manual = (i: number) => attempt(async () => {
-    const [title, url, version, license, code] = SOURCES[i]
-    if (!code || !(await confirm({ title: t('Vols baixar «{{title}}»?', { title }), body: t('Es descarrega del web de l’IOC. No s’hi envia cap apunt.'), action: t('Baixa’l') }))) return
-    setBusy(code)
-    try {
-      const { blob, ...x } = await extract(new File([await fetchManual(getCode(study.pid), code)], `${code}.pdf`))
-      setDraft({ blob, doc: { ...x, title, url, version, license: license || '', author: 'IOC · Departament d’Educació', code, unit: '', tags: '', old: false, extracted: structuredClone(x.parts) } })
-      go('/estudi/importa')
-    } finally { setBusy('') }
-  })
   const manuals = SOURCES.map((s, i) => ({ s, i })).filter(({ s }) => s[4])
   return (
     <>
@@ -46,12 +24,11 @@ export default function Sources() {
         <Callout>{t('2.000 hores: 1.485 al centre i 515 d’estada a l’empresa. La distribució per cursos i l’optativa depenen del centre.')}</Callout>
         <Callout tone="warn">{t('Guies pròpies, sense revisió docent ni caràcter oficial. La cobertura és parcial: inclou els resultats d’aprenentatge i una mostra dels criteris, en síntesi catalana dels mínims estatals.')}</Callout>
         <Disclosure title={t('Manuals de l’IOC')} open>
-          <p className="mb-3 text-[0.95rem] text-soft">{t('Sis PDF amb llicència CC BY-NC-SA 3.0 ES. Es desen només al teu dispositiu.')} {!member && t('Obre l’enllaç, desa el PDF i afegeix-lo des de Temari.')} {remoteReady && !member && t('Si entres al grup classe, els podràs baixar directament.')}</p>
+          <p className="mb-3 text-[0.95rem] text-soft">{t('Sis PDF amb llicència CC BY-NC-SA 3.0 ES. Es desen només al teu dispositiu.')} {t('Obre l’enllaç, desa el PDF i afegeix-lo des de Temari.')}</p>
           <ul className="divide-y divide-line">
             {manuals.map(({ s, i }) => (
               <li key={i} className="flex flex-wrap items-center gap-2 py-2.5"><span className="min-w-52 flex-1"><strong>{s[0]}</strong><br /><span className="text-sm text-soft">{study.moduleName(s[4] || '')} · {s[2]}</span></span>
                 {study.docs.some((d) => d.url === s[1] && d.hasFile) && <Badge tone="good">{t('Al dispositiu')}</Badge>}
-                {member && <Button size="sm" variant="tint" disabled={!!busy || !online} onClick={() => manual(i)}><Download />{busy === s[4] ? t('Baixant…') : t('Baixa i revisa')}</Button>}
                 <Button size="sm" asChild><a href={s[1]} target="_blank" rel="noopener noreferrer"><ExternalLink />PDF</a></Button></li>
             ))}
           </ul>

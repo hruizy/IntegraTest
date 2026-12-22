@@ -8,7 +8,6 @@ import { Button, Card, Meter } from '@/components/ui/core'
 import { DAY, isoDate } from '@/domain/text'
 import { caliArt } from '../cali/cali'
 import { DateTile, useAgenda } from '../coach/coach'
-import { remoteReady } from '../classroom/remote'
 import { quickPlan, reviewPlan, useStart } from '../quiz/actions'
 import { setPlan } from '../quiz/plan-store'
 import { dueCount } from '../quiz/results'
@@ -31,7 +30,7 @@ export function Home() {
   const backupOld = history.length > 2 && Date.now() - (study.profile.lastBackup || study.profile.created) > 30 * DAY
   const links: [string, string, string, LucideIcon][] = [
     ['/estudi/temari', t('Temari'), t('Guies de repàs i apunts'), BookOpen], ['/practica/casos', t('Casos pràctics'), t('De l’entrevista al pla'), HeartHandshake],
-    ['/recursos/directori', t('Recursos socials'), t('Serveis per municipi i necessitat'), Compass], ['/estudi/classe', t('Grup classe'), remoteReady ? t('Materials i calendari comú') : t('Intercanvia apunts amb fitxers'), Users],
+    ['/recursos/directori', t('Recursos socials'), t('Serveis per municipi i necessitat'), Compass], ['/estudi/classe', t('Grup classe'), t('Intercanvia apunts amb fitxers'), Users],
   ]
   const small: [string, string, LucideIcon][] = [
     ['/estudi/importa', t('Afegeix apunts'), Upload], ['/documents/fitxers', t('Documents i dibuixos'), FilePen], ['/documents/corrector', t('Corregeix un text'), SpellCheck], ['/practica/plantilles', t('Plantilles'), Shapes],

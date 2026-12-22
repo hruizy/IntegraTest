@@ -4,7 +4,7 @@ import { type DragEvent, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { attempt } from '@/app/lib'
-import { useGo, useParam } from '@/app/param'
+import { useGo } from '@/app/param'
 import { useStudy } from '@/app/study'
 import { Button, Callout, Card, Check, cn, Disclosure, Field, Input, PageHeader, Select, Textarea } from '@/components/ui/core'
 import { extract } from '@/domain/extract'
@@ -23,7 +23,6 @@ export default function Import() {
   const { t } = useTranslation()
   const study = useStudy()
   const go = useGo()
-  const [target] = useParam('per')
   const [draft, set] = useState<Draft | null>(getDraft)
   const [paste, setPaste] = useState('')
   const [busy, setBusy] = useState(false)
@@ -34,7 +33,7 @@ export default function Import() {
     setBusy(true)
     try {
       const { blob, ...x } = await extract(file)
-      set({ blob, share: target === 'classe', doc: { ...x, extracted: structuredClone(x.parts), code: '0337', unit: '', tags: '', author: '', version: '1', url: '', license: 'Privat', old: false } })
+      set({ blob, doc: { ...x, extracted: structuredClone(x.parts), code: '0337', unit: '', tags: '', author: '', version: '1', url: '', license: 'Privat', old: false } })
       window.scrollTo(0, 0)
     } finally { setBusy(false) }
   })
@@ -73,11 +72,9 @@ export default function Import() {
       e.preventDefault()
       void attempt(async () => {
         const r = await commitDraft(study, draft)
-        const share = draft.share
         cancel()
         toast.success(r.conflicts ? t('Desat. Hi ha possibles contradiccions per revisar.') : t('Document desat.'))
-        if (share) go('/estudi/classe', { comparteix: r.id })
-        else go(`/estudi/temari/${r.id}`)
+        go(`/estudi/temari/${r.id}`)
       })
     }}>
       <PageHeader title={t('Revisa el text extret')} back={<Button variant="ghost" size="sm" onClick={cancel}><ArrowLeft />{t('Tria un altre fitxer')}</Button>}>

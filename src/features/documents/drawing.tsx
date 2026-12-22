@@ -1,7 +1,7 @@
 import { Link, useParams } from '@tanstack/react-router'
 import type Konva from 'konva'
 import {
-  ArrowLeft, ArrowUpRight, BookPlus, Circle, EllipsisVertical, Eraser, FilePlus2, Hand, ImageDown, ImagePlus, type LucideIcon, Maximize, Minus, MousePointer2, Pencil, Redo2, Share2, Square, Trash2, Type, Undo2, ZoomIn, ZoomOut,
+  ArrowLeft, ArrowUpRight, BookPlus, Circle, EllipsisVertical, Eraser, FilePlus2, Hand, ImageDown, ImagePlus, type LucideIcon, Maximize, Minus, MousePointer2, Pencil, Redo2, Square, Trash2, Type, Undo2, ZoomIn, ZoomOut,
 } from 'lucide-react'
 import { type KeyboardEvent, memo, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -19,7 +19,6 @@ import { db, type Drawing, type Shape, type ShapeKind } from '@/data/db'
 import { check, fileName } from '@/domain/text'
 import { readPicture } from './images'
 import { type Assets, bounds, drawingBlob, drawingPng, H, loadAssets, paintShape, TEXT_FONT, W } from './paint'
-import { remoteReady } from '../classroom/remote'
 import { copyToLibrary, createNote } from './store'
 
 type Mode = Exclude<ShapeKind, 'image'> | 'select' | 'pan'
@@ -101,7 +100,7 @@ function Canvas({ initial }: { initial: Drawing }) {
   const [width, setWidth] = useState(5)
   const [draft, setDraft] = useState<Shape | null>(null)
   const [textBox, setTextBox] = useState<{ x: number; y: number; index: number } | null>(null)
-  const [dialog, setDialog] = useState<'note' | 'copy' | 'share' | null>(null)
+  const [dialog, setDialog] = useState<'note' | 'copy' | null>(null)
   const [assets, setAssets] = useState<Assets>(new Map())
   const [view, setView] = useState({ zoom: 1, x: 0, y: 0 })
   const [size, setSize] = useState({ w: 300, h: 200 })
@@ -277,7 +276,7 @@ function Canvas({ initial }: { initial: Drawing }) {
         <Menu trigger={<Button size="icon" variant="ghost" aria-label={t('Més opcions')}><EllipsisVertical /></Button>} items={[
           { label: t('Desa en PNG'), icon: ImageDown, onSelect: () => void attempt(async () => download(await drawingBlob({ objects }), fileName(current.current.title, 'png'))) },
           { label: t('Insereix en un document'), icon: FilePlus2, onSelect: () => setDialog('note') },
-          { label: t('Copia al temari'), icon: BookPlus, onSelect: () => setDialog('copy') }, remoteReady && { label: t('Comparteix amb la classe'), icon: Share2, onSelect: () => setDialog('share') },
+          { label: t('Copia al temari'), icon: BookPlus, onSelect: () => setDialog('copy') },
           { label: t('Neteja el llenç'), icon: Trash2, danger: true, disabled: !objects.length, onSelect: () => { commit([]); toast(t('Llenç buit.'), { action: { label: t('Desfés'), onClick: () => undoRef.current() } }) } },
         ]} />
       </div>
@@ -323,8 +322,8 @@ function Canvas({ initial }: { initial: Drawing }) {
           {notes?.map((n) => <Button key={n.id} className="w-full justify-start" onClick={() => insertInto(n.id)}>{n.title}</Button>)}
         </Dialog>
       )}
-      {(dialog === 'copy' || dialog === 'share') && <DescribeDialog text={objects.filter((o) => o.kind === 'text').map((o) => o.text).join('\n')} onClose={() => setDialog(null)}
-        onSave={(d) => attempt(async () => { await flush(); await copyToLibrary(study, current.current.title, await drawingBlob({ objects }), 'png', dialog === 'share', d); go('/estudi/importa') })} />}
+      {dialog === 'copy' && <DescribeDialog text={objects.filter((o) => o.kind === 'text').map((o) => o.text).join('\n')} onClose={() => setDialog(null)}
+        onSave={(d) => attempt(async () => { await flush(); await copyToLibrary(study, current.current.title, await drawingBlob({ objects }), 'png', d); go('/estudi/importa') })} />}
     </div>
   )
 }

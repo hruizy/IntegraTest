@@ -1,0 +1,2472 @@
+{
+ "info": {
+  "file": "Recull_recursos_Blanes_Lloret_Palafolls_Tordera_Pineda_2026.docx",
+  "sha256": "b3ac5de54ab9706df503e37fc9cbe4fd77df080c7b00dc42a6e5ef37aa24b257"
+ },
+ "rows": [
+  {
+   "id": "B01",
+   "town": "B",
+   "kind": "slo",
+   "title": "Servei Local d’Ocupació de Blanes",
+   "who": "Persones de Blanes i rodalia que cerquen feina o volen reincorporar-se al mercat laboral.",
+   "what": "Orientació individual, itineraris, tutories, tallers i borsa de treball gratuïta.",
+   "how": "Contacta per iniciar l’alta i assistir a la sessió informativa. El web demana més de 16 anys, DNI o NIE amb permís de treball vigent i documentació com el DARDO. Un cop inscrit, indica la referència de les ofertes que t’interessen.",
+   "contact": "Av. de l’Estació, 43, Escola Safa · 972 358 260 · clubdelafeina@blanes.cat.",
+   "sources": [
+    [
+     "Servei i alta",
+     "https://promocio.blanes.cat/servei-local-docupacio/"
+    ],
+    [
+     "Borsa",
+     "https://promocio.blanes.cat/ofertes-feina-llista/"
+    ],
+    [
+     "Tallers",
+     "https://promocio.blanes.cat/sessions-de-suport-en-la-recerca-de-feina/"
+    ],
+    [
+     "Gratuïtat",
+     "https://promocio.blanes.cat/dubtes-frequents-docupacio/"
+    ]
+   ]
+  },
+  {
+   "id": "B02",
+   "town": "B",
+   "kind": "socbl",
+   "title": "Oficina de Treball del SOC de Blanes",
+   "who": "Persones que necessiten inscriure’s o gestionar la demanda d’ocupació.",
+   "what": "Alta i renovació de la demanda, orientació, informació de cursos i serveis ocupacionals.",
+   "how": "Es recomana demanar cita al SOC. Conserva el DARDO i comprova la data de renovació. Les consultes sobre cobrament de prestacions es fan al SEPE, recurs 29.",
+   "contact": "Pl. de l’Onze de Setembre, 22-23-24 · 930 886 200 · otg_blanes.soc@gencat.cat.",
+   "sources": [
+    [
+     "Directori SOC",
+     "https://serveiocupacio.gencat.cat/ca/soc/com-ens-organitzem/oficines-treball/index.html"
+    ],
+    [
+     "Cita i serveis",
+     "https://serveiocupacio.gencat.cat/es/detall/article/Ciutadans-00008"
+    ]
+   ]
+  },
+  {
+   "id": "B03",
+   "town": "B",
+   "kind": "feina",
+   "title": "Feina Activa",
+   "who": "Persones candidates que volen ampliar la recerca de feina.",
+   "what": "Portal del SOC per cercar ofertes per ocupació i localitat i presentar candidatures.",
+   "how": "Registra’t, completa el perfil i cerca Blanes, la Selva i municipis propers segons la teva mobilitat. Revisa les condicions de cada oferta. El compte del portal és independent de l’alta com a demandant al SOC.",
+   "contact": "Servei en línia de la Generalitat.",
+   "sources": [
+    [
+     "Portal Feina Activa",
+     "https://feinaactiva.gencat.cat/ca/home"
+    ]
+   ]
+  },
+  {
+   "id": "B04",
+   "town": "B",
+   "kind": "cido",
+   "title": "Ocupació pública de l’Ajuntament",
+   "who": "Persones interessades en places o borses de treball municipals.",
+   "what": "Convocatòries, bases, processos selectius, resultats i oferta pública d’ocupació.",
+   "how": "Consulta els processos de selecció de Recursos Humans. Llegeix les bases de cada convocatòria per confirmar titulació, català, documentació, taxes i termini. La borsa municipal de selecció és un canal diferent de la borsa del SLO.",
+   "contact": "C. Ample, 11 · 972 379 345 · rrhh@blanes.cat · seleccio@blanes.cat.",
+   "sources": [
+    [
+     "Recursos Humans",
+     "https://ajuntament.blanes.cat/docweb/rrhh"
+    ]
+   ]
+  },
+  {
+   "id": "B05",
+   "town": "B",
+   "kind": "jovocup",
+   "title": "Suport a l’Ocupació Juvenil",
+   "who": "Joves que compleixen els requisits del programa.",
+   "what": "Orientació, mentoria, acompanyament per cercar feina o formació i suport a la continuïtat educativa.",
+   "how": "Demana cita. La pàgina publica més de 16 i menys de 30 anys, situació d’atur, inscripció com a demandant al SOC i ser beneficiari de Garantia Juvenil. Si tens 16 anys o dubtes sobre l’alta, consulta-ho directament.",
+   "contact": "Av. de l’Estació, 43 · 972 358 260 ext. 4409 · WhatsApp 972 379 390 · ocupaciojuvenil@blanes.cat.",
+   "sources": [
+    [
+     "Programa SOJ",
+     "https://promocio.blanes.cat/soj-ajuntament-de-blanes/"
+    ]
+   ]
+  },
+  {
+   "id": "B06",
+   "town": "B",
+   "kind": "jov",
+   "title": "Punt d’Informació Juvenil",
+   "who": "Joves que necessiten orientació inicial sobre estudis, feina o altres qüestions.",
+   "what": "Informació i assessorament educatiu i laboral, així com sobre habitatge, voluntariat i altres àmbits juvenils.",
+   "how": "Truca o escriu per concertar atenció individualitzada i confirmar el punt de trobada.",
+   "contact": "680 990 157 · informaciojuvenil@blanes.cat. Punts publicats: c. Ample, 11, i Espai Jove Nau 4, av. de l’Estació, 70.",
+   "sources": [
+    [
+     "PIJ i Espai Jove",
+     "https://www.blanes.cat/docweb/joventut.inici"
+    ]
+   ]
+  },
+  {
+   "id": "B07",
+   "town": "B",
+   "kind": "sil",
+   "title": "Fundació ASPRONIS Servei d’Inserció Laboral",
+   "who": "Persones en situació de vulnerabilitat laboral, incloses persones amb discapacitat o trastorns de salut mental.",
+   "what": "Orientació, competències laborals, mediació amb empreses, treball amb suport i acompanyament per mantenir la feina.",
+   "how": "Contacta amb el SIL perquè valori el perfil i indiqui el programa i el lloc d’atenció. El directori situa el SIL a Malgrat i atenció SIOAS també a Lloret.",
+   "contact": "937 654 620 · sil@aspronis.com. Serveis centrals: av. Sanllehí i Bosch, 12-14, Malgrat de Mar.",
+   "sources": [
+    [
+     "Orientació i inserció",
+     "https://www.aspronis.com/formacio-i-insercio/orientacio-i-insercio/"
+    ],
+    [
+     "Contactes",
+     "https://www.aspronis.com/la-fundacio/aspronis-qui-som/contactans/"
+    ]
+   ]
+  },
+  {
+   "id": "B08",
+   "town": "B",
+   "kind": "moli",
+   "title": "Fundació El Molí d’en Puigvert",
+   "who": "Especialment persones amb trastorns de salut mental de la Selva marítima i el Maresme.",
+   "what": "Formació, preparació i acompanyament per a la inserció laboral; disposa de Centre Especial de Treball.",
+   "how": "Contacta amb la central per valorar l’itinerari i les places. La botiga de Blanes no consta com a punt d’orientació laboral.",
+   "contact": "C. Gorg El Molí d’en Puigvert, 1, Palafolls · 931 155 060 · info@fundaciomoli.org.",
+   "sources": [
+    [
+     "La fundació",
+     "https://www.fundaciomoli.org/fundacio/"
+    ],
+    [
+     "Contacte",
+     "https://www.fundaciomoli.org/contacte/"
+    ]
+   ]
+  },
+  {
+   "id": "B09",
+   "town": "B",
+   "kind": "curs",
+   "title": "Oferta formativa de l’Ajuntament de Blanes",
+   "who": "Persones que cerquen feina o volen millorar la seva ocupació.",
+   "what": "Accions formatives 100% subvencionades. El catàleg municipal inclou graus C i altres cursos professionals.",
+   "how": "Contacta amb Promoció per conèixer properes edicions, requisits i selecció. El calendari 2026 mostra cursos de magatzem i anglès comercial que el 5 de novembre ja han començat; no s’han de considerar inscripcions obertes.",
+   "contact": "Av. de l’Estació, 43 · 972 358 260 · promocio@blanes.cat.",
+   "note": "La fitxa de fabricació mecànica conté una data final incoherent. Cal confirmar-la amb el servei.",
+   "sources": [
+    [
+     "Oferta i calendari",
+     "https://promocio.blanes.cat/oferta-formativa-de-lajuntament-de-blanes/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "B10",
+   "town": "B",
+   "kind": "socform",
+   "title": "Cercador integrat de formació del SOC",
+   "who": "Persones que volen adquirir o actualitzar competències professionals.",
+   "what": "Cerca de cursos, especialitats i centres de formació per família professional i territori.",
+   "how": "Comença per Blanes i la Selva; amplia a municipis propers o modalitats a distància. Confirma amb l’entitat les places, el calendari, el lloc de pràctiques i els requisits acadèmics o d’inscripció al SOC.",
+   "contact": "Servei en línia; la inscripció concreta es gestiona segons la fitxa de cada curs.",
+   "note": "Un centre acreditat no té necessàriament una convocatòria oberta en aquell moment.",
+   "sources": [
+    [
+     "Cercador del SOC",
+     "https://serveiocupacio.gencat.cat/ca/persones/vull-formar-me/cercadors-formacio-especialitats/cercador-integrat"
+    ]
+   ]
+  },
+  {
+   "id": "B11",
+   "town": "B",
+   "kind": "campus",
+   "title": "Plataforma municipal formacio.blanes.cat",
+   "who": "Ciutadania que vol consultar recursos oberts; també conté espais de formació interna municipal.",
+   "what": "Materials i recursos d’aprenentatge en un entorn virtual.",
+   "how": "Entra a Recursos en obert o a la categoria Ciutadania. Els continguts per al personal de l’Ajuntament requereixen registre previ de Recursos Humans.",
+   "contact": "Accés en línia.",
+   "note": "La portada anuncia els cursos en línia com a espai en construcció. Per a cursos municipals amb inscripció, prioritza el recurs 9.",
+   "sources": [
+    [
+     "Plataforma de formació",
+     "https://formacio.blanes.cat/"
+    ]
+   ]
+  },
+  {
+   "id": "B12",
+   "town": "B",
+   "kind": "cfa",
+   "title": "Centre de Formació d’Adults Es Piteus",
+   "who": "Persones adultes que volen reprendre estudis o reforçar aprenentatges bàsics.",
+   "what": "Formació instrumental, llengües, GESO i preparació d’accés a altres estudis. El CAM és una via de preparació i accés a grau mitjà per a qui compleix les condicions.",
+   "how": "Demana orientació a secretaria per valorar estudis previs, edat d’accés, nivell i places. Per a competència digital, consulta també COMPETIC, recurs 18.",
+   "contact": "C. de les Alberes, 7 · 972 350 918 · cfa-espiteus@xtec.cat.",
+   "sources": [
+    [
+     "Centre i oferta",
+     "https://agora.xtec.cat/cfa-espiteus/"
+    ],
+    [
+     "Preinscripció",
+     "https://agora.xtec.cat/cfa-espiteus/secretaria/preinscripcio/"
+    ]
+   ]
+  },
+  {
+   "id": "B13",
+   "town": "B",
+   "kind": "fp",
+   "title": "Institut S’Agulla",
+   "who": "Persones interessades en sanitat i serveis a la comunitat.",
+   "what": "Grau mitjà de Farmàcia i Parafarmàcia, Atenció a Persones en Situació de Dependència i Cures Auxiliars d’Infermeria. Grau superior d’Integració Social, Documentació i Administració Sanitàries i Educació Infantil.",
+   "how": "Consulta la via d’accés del cicle, el procés d’admissió i les vacants.",
+   "contact": "Ctra. de Malgrat, 13 · 972 331 460 · b7005731@xtec.cat.",
+   "sources": [
+    [
+     "Institut i estudis",
+     "https://agora.xtec.cat/ins-sagulla/"
+    ]
+   ]
+  },
+  {
+   "id": "B14",
+   "town": "B",
+   "kind": "fp",
+   "title": "Institut Serrallarga",
+   "who": "Persones que busquen FP i altres itineraris professionals.",
+   "what": "Oferta en electricitat, administració, comerç, construcció, química i màrqueting; també PFI, IFE i ensenyaments esportius.",
+   "how": "Contacta amb el centre per triar itinerari i confirmar la titulació o les condicions d’accés. Els PFI i els IFE tenen perfils d’admissió propis.",
+   "contact": "C. Joan Benejam, 1 · 972 331 005 · iesserrallarga@xtec.cat.",
+   "sources": [
+    [
+     "Oferta i secretaria",
+     "https://agora.xtec.cat/iesserrallarga/"
+    ]
+   ]
+  },
+  {
+   "id": "B15",
+   "town": "B",
+   "kind": "fp",
+   "title": "Institut Sa Palomera",
+   "who": "Persones interessades en informàtica i especialització tecnològica.",
+   "what": "Grau bàsic d’Informàtica d’Oficina, grau mitjà de Sistemes Microinformàtics i Xarxes, graus superiors ASIX i DAW, i especialitzacions d’IA i Big Data i de videojocs i realitat virtual.",
+   "how": "Consulta admissió, vacants i requisits, especialment per als cursos d’especialització. Confirma els horaris directament amb el centre.",
+   "contact": "C. Vilar Petit, 24 · 972 350 909 · cicles@sapalomera.cat.",
+   "sources": [
+    [
+     "FP informàtica",
+     "https://www.sapalomera.cat/estudis/cicles-formatius-informatica/"
+    ]
+   ]
+  },
+  {
+   "id": "B16",
+   "town": "B",
+   "kind": "cat",
+   "title": "Oficina de Català de Blanes CPNL",
+   "who": "Persones adultes que volen aprendre català o acreditar-ne el nivell.",
+   "what": "Cursos de català i pràctica de la llengua, amb iniciatives com el Voluntariat per la llengua.",
+   "how": "Consulta calendari, prova de nivell si escau i preu del curs. La programació publicada inclou setembre-desembre de 2026; confirma el proper període d’inscripció.",
+   "contact": "C. Jaume Arcelós, 7 · 972 358 555 · blanes@cpnl.cat.",
+   "sources": [
+    [
+     "Oficina",
+     "https://www.cpnl.cat/xarxa/cnlgirona/blanes/"
+    ],
+    [
+     "Oferta de cursos",
+     "https://www.cpnl.cat/xarxa/cnlgirona/blanes/oferta-de-cursos/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "B17",
+   "town": "B",
+   "kind": "idioma",
+   "title": "Escola Oficial d’Idiomes de Blanes",
+   "who": "Persones que volen estudiar i certificar idiomes oficialment.",
+   "what": "Alemany, anglès, francès i català C2. L’oferta 2026-2027 inclou anglès C1 i català C2 semipresencials.",
+   "how": "Consulta matrícula, nivell i taxes. Accés general amb 16 anys complerts l’any d’inici; a partir de 14 per a una llengua diferent de la cursada a l’ESO.",
+   "contact": "C. Jaume Arcelós, 7 · 972 331 345 · eoiblanes@xtec.cat.",
+   "sources": [
+    [
+     "Cursos oficials",
+     "https://agora-eoi.xtec.cat/eoiblanes/informacio-general/cursos-oficials-2/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "B18",
+   "town": "B",
+   "kind": "digital",
+   "title": "COMPETIC al CFA Es Piteus",
+   "who": "Persones adultes que volen aprendre i acreditar competència digital.",
+   "what": "El centre publica COMPETIC 1, 2 i 3 per al curs 2026-2027 i informa de les equivalències amb ACTIC.",
+   "how": "Consulta a secretaria el nivell adequat, els requisits i les vacants. És una opció formativa per adquirir competències amb acompanyament.",
+   "contact": "C. de les Alberes, 7 · 972 350 918 · cfa-espiteus@xtec.cat.",
+   "sources": [
+    [
+     "Oferta COMPETIC",
+     "https://agora.xtec.cat/cfa-espiteus/ensenyaments/ensenyaments-transprofessionals/competencia-digital-competic/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "B19",
+   "town": "B",
+   "kind": "examen",
+   "title": "ACTIC Centre examinador de Blanes",
+   "who": "Persones que volen acreditar els seus coneixements digitals mitjançant una prova.",
+   "what": "Examen oficial al centre de Promoció de la Ciutat i orientació sobre materials de preparació.",
+   "how": "Fes la inscripció al portal ACTIC i tria centre i data disponibles. Confirma taxa o exempció aplicable i el temari corresponent.",
+   "contact": "Av. de l’Estació, 43 · 972 358 260 · promocio@blanes.cat.",
+   "note": "Hi ha un canvi de temari des del 15 de setembre de 2026 segons la data de sol·licitud. No utilitzis materials antics sense comprovar que et corresponen.",
+   "sources": [
+    [
+     "Centre i temari",
+     "https://promocio.blanes.cat/prearat-per-obtenir-lactic/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "B20",
+   "town": "B",
+   "kind": "tria",
+   "title": "Tria Educativa i informació XTEC",
+   "who": "Persones que han de decidir què estudiar i per quina via accedir-hi.",
+   "what": "Tria Educativa permet comparar FP, graus, PFI, itineraris i especialitzacions. XTEC aporta informació educativa complementària.",
+   "how": "Compara família professional, requisits, centres i continuïtat d’estudis. Després confirma l’oferta local amb el centre i segueix el calendari oficial de preinscripció.",
+   "contact": "Portals educatius de la Generalitat.",
+   "sources": [
+    [
+     "FP a Tria Educativa",
+     "https://triaeducativa.gencat.cat/ca/fp/"
+    ],
+    [
+     "XTEC",
+     "https://xtec.gencat.cat/ca/inici"
+    ]
+   ]
+  },
+  {
+   "id": "B21",
+   "town": "B",
+   "kind": "ioc",
+   "title": "Institut Obert de Catalunya IOC",
+   "who": "Persones que necessiten compatibilitzar estudis, feina i responsabilitats personals.",
+   "what": "Ensenyament públic a distància: GES, batxillerat, FP i altres estudis.",
+   "how": "Consulta el calendari vigent de l’IOC i comprova quines proves, pràctiques o sessions són presencials.",
+   "contact": "Consulta requisits i procediment al web de l’IOC.",
+   "note": "L’FP té proves finals presencials a Catalunya i alguns cicles inclouen jornades presencials. Preveu també les pràctiques.",
+   "sources": [
+    [
+     "FP i calendari",
+     "https://ioc.xtec.cat/educacio/estudis/cicles-formatius-de-formacio-professional/"
+    ],
+    [
+     "Termini GES",
+     "https://ioc.xtec.cat/educacio/matricula-oberta-per-estudiar-graduat-en-educacio-secundaria-per-a-persones-adultes-al-segon-semestre/"
+    ]
+   ],
+   "alert": "Els terminis de preinscripció del novembre de 2026 ja han passat."
+  },
+  {
+   "id": "B22",
+   "town": "B",
+   "kind": "fpca",
+   "title": "Acreditació de competències Agència FPCAT",
+   "who": "Persones amb experiència laboral o aprenentatges no reconeguts oficialment.",
+   "what": "Procediment d’assessorament i avaluació per acreditar competències i facilitar la continuïtat cap a un certificat professional o un títol d’FP.",
+   "how": "La inscripció està disponible tot l’any. Revisa edat, situació documental i experiència o hores de formació exigides per al nivell, i prepara els justificants.",
+   "contact": "Informació i inscripció telemàtica de l’Agència FPCAT.",
+   "note": "Acreditar competències no atorga automàticament tot un títol d’FP.",
+   "sources": [
+    [
+     "Servei d’acreditació",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar"
+    ],
+    [
+     "Requisits",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar/requisits-dadmissio-i-verificacio-documental-del-servei-dacreditacio"
+    ]
+   ]
+  },
+  {
+   "id": "B23",
+   "town": "B",
+   "kind": "continua",
+   "title": "Consorci per a la Formació Contínua",
+   "who": "Principalment persones treballadores en actiu; alguns cursos admeten persones aturades.",
+   "what": "Formació subvencionada per millorar competències i progressar professionalment.",
+   "how": "Cerca per territori, modalitat i especialitat i contacta directament amb l’entitat organitzadora. No cal que l’empresa tramiti la teva inscripció. Confirma requisits, places i certificació de cada acció.",
+   "contact": "Cercador en línia amb el contacte de cada curs.",
+   "sources": [
+    [
+     "Cercador del Consorci",
+     "https://conforcat.gencat.cat/ca/Treballadors/cercador-cursos-del-consorci/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "B24",
+   "town": "B",
+   "kind": "fundae",
+   "title": "FUNDAE Formació programada per l’empresa",
+   "who": "Persones assalariades amb necessitats formatives vinculades a la feina.",
+   "what": "Via perquè l’empresa organitzi formació i en gestioni el finançament mitjançant bonificacions. La formació és gratuïta per a la persona treballadora.",
+   "how": "Parla amb la persona responsable de formació o Recursos Humans i concreta què necessites aprendre. Cal que l’empresa verifiqui els requisits i gestioni el procés; un curs particular no és automàticament bonificable.",
+   "contact": "Consulta l’empresa i les iniciatives de FUNDAE.",
+   "sources": [
+    [
+     "Formació i iniciatives",
+     "https://www.fundae.es/formacion/iniciativas/iniciativas"
+    ]
+   ]
+  },
+  {
+   "id": "B25",
+   "town": "B",
+   "kind": "efundae",
+   "title": "eFundae i Digitalízate",
+   "who": "Persones ocupades o en recerca de feina que volen reforçar competències digitals.",
+   "what": "Formació en línia sense cost i materials gratuïts d’empreses i entitats col·laboradores.",
+   "how": "Revisa la durada, els requisits, el registre i el document que s’obté en acabar. Pot complementar un itinerari local i es pot seguir des de Blanes.",
+   "contact": "Accés en línia.",
+   "note": "Un certificat d’aprofitament o d’una empresa tecnològica té un valor diferent d’un certificat professional oficial.",
+   "sources": [
+    [
+     "Recursos per a treballadors",
+     "https://www.fundae.es/trabajadores"
+    ],
+    [
+     "Digitalízate",
+     "https://experienciafundae.es/digitalizate/1"
+    ]
+   ]
+  },
+  {
+   "id": "B26",
+   "town": "B",
+   "kind": "empresa",
+   "title": "Servei de Creació i Consolidació d’Empreses",
+   "who": "Persones que volen emprendre i negocis de Blanes i rodalia.",
+   "what": "Assessorament gratuït de viabilitat, pla d’empresa, tràmits, finançament i gestió; també formació empresarial.",
+   "how": "Emplena el formulari del web per concertar una cita presencial o per videoconferència. Porta una descripció de la idea i els primers dubtes sobre costos i clients.",
+   "contact": "Av. de l’Estació, 43 · 972 358 260 ext. 4453 · lluiscampderrich@blanes.cat.",
+   "sources": [
+    [
+     "Servei d’empreses",
+     "https://promocio.blanes.cat/servei-de-creacio-i-consolidacio-dempreses/"
+    ],
+    [
+     "Obrir un negoci",
+     "https://promocio.blanes.cat/obrir-un-negoci-a-blanes/"
+    ]
+   ]
+  },
+  {
+   "id": "B27",
+   "town": "B",
+   "kind": "bib",
+   "title": "Biblioteca municipal Roberto Bolaño",
+   "who": "Persones que necessiten recursos d’estudi, autoaprenentatge i accés digital.",
+   "what": "Ordinadors, Internet, Wi-Fi i informació bibliogràfica per estudiar, cercar cursos o preparar candidatures.",
+   "how": "Per utilitzar els ordinadors cal carnet i alta al servei. Consulta reserves i disponibilitat; confirma quin suport es pot oferir per a la gestió concreta.",
+   "contact": "Pg. de Catalunya, 2 · 972 358 033 · biblioteca@blanes.cat.",
+   "sources": [
+    [
+     "Biblioteca",
+     "https://bibgirona.cat/biblioteca/blanes"
+    ],
+    [
+     "Internet i Wi-Fi",
+     "https://www.bibgirona.cat/biblioteca/blanes/biblio/12-internet"
+    ]
+   ]
+  },
+  {
+   "id": "B28",
+   "town": "B",
+   "kind": "oac",
+   "title": "AMIC i seu electrònica municipal",
+   "who": "Ciutadania que necessita informació o tràmits de l’Ajuntament.",
+   "what": "Atenció municipal, registre de documentació i accés al catàleg de tràmits i a la carpeta ciutadana.",
+   "how": "Consulta el tràmit a la seu electrònica o demana cita a l’AMIC. Comprova documentació i identificació electrònica necessàries abans de començar.",
+   "contact": "Pg. de Dintre, 29 · 972 379 300 · amic@blanes.cat.",
+   "sources": [
+    [
+     "Oficina AMIC",
+     "https://www.blanes.cat/docweb/amic"
+    ],
+    [
+     "Seu electrònica",
+     "https://seu.blanes.cat/"
+    ]
+   ]
+  },
+  {
+   "id": "B29",
+   "town": "B",
+   "kind": "sepe",
+   "title": "SEPE Prestacions i subsidis d’atur",
+   "who": "Persones que volen consultar o tramitar protecció per desocupació.",
+   "what": "Informació i tramitació de prestacions i subsidis, diferenciades de la gestió de la demanda que fa el SOC.",
+   "how": "Utilitza la seu del SEPE o demana cita per a l’oficina de prestacions. Comprova la inscripció com a demandant i els requisits del tràmit. El web també ofereix vies de presol·licitud.",
+   "contact": "Canal oficial de cita i tràmits del SEPE.",
+   "sources": [
+    [
+     "Cita prèvia i opcions de tramitació",
+     "https://sede.sepe.gob.es/portalSede/es/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa"
+    ]
+   ]
+  },
+  {
+   "id": "B30",
+   "town": "B",
+   "kind": "social",
+   "title": "Serveis Socials Bàsics de Blanes",
+   "who": "Veïns i veïnes amb necessitats socials o dificultats per cobrir necessitats bàsiques.",
+   "what": "Informació, orientació i assessorament sobre drets, recursos socials i gestió de tràmits, amb valoració professional.",
+   "how": "Demana quin sector et correspon segons el domicili. Si tens dificultats econòmiques, familiars o d’accés als serveis, explica-les perquè es valori el suport adequat.",
+   "contact": "Sectors I, III i IV: c. Francesc Macià, 26 · 972 336 111. Sector II: av. de l’Estació, 43 · 972 359 007.",
+   "sources": [
+    [
+     "Serveis Socials municipals",
+     "https://blanes.cat/docweb/social.serveisocials"
+    ]
+   ]
+  },
+  {
+   "id": "L01",
+   "town": "L",
+   "kind": "slo",
+   "title": "Servei d’Ocupació Municipal de Lloret de Mar",
+   "who": "Persones que busquen feina i empreses que necessiten personal.",
+   "what": "Servei gratuït d’orientació, suport a la recerca i intermediació mitjançant la borsa municipal.",
+   "how": "Registra’t a somlloret.cat i completa les dades i el currículum. La fitxa publica més de 16 anys i DNI o NIE amb permís de treball vigent; consulta el cas concret si tens 16 anys. Per activar el registre cal aportar identificació. L’atenció presencial requereix cita.",
+   "contact": "C. Verge de Loreto, 3 · 972 349 715 · som@lloret.cat.",
+   "note": "La seu actual és Promoció Lloret; algunes pàgines antigues encara indiquen Can Saragossa.",
+   "sources": [
+    [
+     "Servei i requisits",
+     "https://www.lloret.cat/ca/seccions/promocio-lloret/som/presentacio-del-som-servei-docupacio-municipal"
+    ],
+    [
+     "Borsa SOM",
+     "https://www.somlloret.cat/ca"
+    ]
+   ]
+  },
+  {
+   "id": "L02",
+   "town": "L",
+   "kind": "socbl",
+   "title": "SOC i Oficina de Treball de Blanes",
+   "who": "Persones de Lloret que necessiten inscriure’s o gestionar la demanda d’ocupació.",
+   "what": "Tràmits de demanda, orientació i informació de cursos i recursos ocupacionals.",
+   "how": "Contacta amb el SOC per confirmar l’oficina assignada i el tràmit. Per a l’atenció presencial es recomana cita prèvia. El web municipal de Lloret remet a l’oficina de Blanes. Revisa el DARDO i conserva la data de renovació.",
+   "contact": "Pl. de l’Onze de Setembre, 22-23-24, Blanes · 930 886 200 · otg_blanes.soc@gencat.cat.",
+   "note": "Atenció presencial fora de Lloret. Per prestacions econòmiques cal consultar el SEPE.",
+   "sources": [
+    [
+     "Oficines i tràmits SOC",
+     "https://serveiocupacio.gencat.cat/ca/detall/article/Ciutadans-00008"
+    ],
+    [
+     "Referència municipal",
+     "https://www.lloret.cat/ca/seccions/promocio-lloret/som/recursos-dambit-laboral/adreces-dinteres-per-la-recerca-de-feina"
+    ],
+    [
+     "Directori oficial",
+     "https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=9213"
+    ]
+   ]
+  },
+  {
+   "id": "L03",
+   "town": "L",
+   "kind": "empresa",
+   "title": "Assessorament a empreses i emprenedoria de Promoció Lloret",
+   "who": "Persones amb una idea de negoci i empreses que necessiten consolidar-se.",
+   "what": "Informació sobre tràmits, ajuts i finançament; anàlisi de viabilitat i pla d’empresa; formació i seguiment inicial, en col·laboració amb Emprèn Empresa La Selva.",
+   "how": "Demana cita al servei d’empreses del SOM i explica en quin punt es troba el projecte. Prepara una descripció de l’activitat, les necessitats i les preguntes per aprofitar l’assessorament.",
+   "contact": "Promoció Lloret, c. Verge de Loreto, 3 · 972 349 715 · somempresa@lloret.cat.",
+   "note": "Els ajuts i les activitats formatives depenen de cada convocatòria.",
+   "sources": [
+    [
+     "Servei d’emprenedoria",
+     "https://www.lloret.cat/ca/seccions/promocio-lloret/serveis-a-lempresa/emprenedoria"
+    ],
+    [
+     "Ubicació municipal",
+     "https://www.lloret.cat/ca/ajuntament/"
+    ]
+   ]
+  },
+  {
+   "id": "L04",
+   "town": "L",
+   "kind": "curs",
+   "title": "Formació ocupacional del SOM",
+   "who": "Persones en edat laboral residents a Lloret de Mar que volen millorar les seves competències.",
+   "what": "Cursos gratuïts. La programació del segon semestre de 2026 inclou competències turístiques, idiomes professionals i altres oficis.",
+   "how": "Consulta cada curs a somlloret.cat. La convocatòria demana empadronament i còpia del DNI o NIE; limita la preinscripció a dos cursos amb ordre de preferència. També hi pot haver requisits específics segons l’acció.",
+   "contact": "SOM, c. Verge de Loreto, 3 · 972 349 715 · som@lloret.cat.",
+   "note": "La preinscripció va començar l’1 d’octubre. Confirma calendari, vacants i admissió actuals.",
+   "sources": [
+    [
+     "Programació segon semestre 2026",
+     "https://www.lloret.cat/ca/seccions/promocio-lloret/agenda/formacio-2n_semestre_2026"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "L05",
+   "town": "L",
+   "kind": "cfa",
+   "title": "Centre de Formació d’Adults de Lloret de Mar",
+   "who": "Persones adultes que volen reprendre estudis o reforçar coneixements bàsics.",
+   "what": "Formació instrumental, GES, català, castellà, anglès, preparació d’accés a grau superior i suport al GES a distància de l’IOC.",
+   "how": "Demana orientació sobre estudis previs, edat d’accés, nivell i places. El web publica oferta 2026-2027 i anuncia disponibilitat en alguns ensenyaments; cal confirmar quins. Per a la matrícula del GES de l’IOC, telefona al centre per concertar l’atenció.",
+   "contact": "Pl. Pere Torrent, s/n · 972 362 020 · cfalloretdemar@xtec.cat.",
+   "note": "La disponibilitat anunciada no garanteix plaça en un ensenyament concret.",
+   "sources": [
+    [
+     "Centre i matrícula",
+     "https://agora.xtec.cat/cfalloretdemar/"
+    ],
+    [
+     "Oferta 2026-2027",
+     "https://agora.xtec.cat/cfalloretdemar/oferta-formativa/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "L06",
+   "town": "L",
+   "kind": "fp",
+   "title": "Institut Ramon Coll i Rodés",
+   "who": "Persones interessades en hostaleria, restauració, turisme o imatge i so.",
+   "what": "FP de Cuina i Gastronomia; Forneria, Pastisseria i Confiteria; Serveis en Restauració; Vídeo, Discjòquei i So; i Gestió d’Allotjaments Turístics. També publica especialització de forneria i brioixeria artesanal, PFI i IFE.",
+   "how": "Consulta amb secretaria la titulació requerida, el procés d’admissió i les vacants. Els PFI, l’IFE i els cursos d’especialització tenen condicions pròpies i no substitueixen una preinscripció ordinària.",
+   "contact": "C. Senyora de Rossell, 28-30 · 972 370 385 / 695 571 164.",
+   "note": "Confirma l’oferta i les places del curs que vols iniciar.",
+   "sources": [
+    [
+     "Estudis i secretaria",
+     "https://agora.xtec.cat/iesramoncoll/"
+    ]
+   ]
+  },
+  {
+   "id": "L07",
+   "town": "L",
+   "kind": "fp",
+   "title": "Institut Rocagrossa",
+   "who": "Persones interessades en formació professional vinculada a l’activitat física i l’esport.",
+   "what": "El centre publica FP i documenta activitat dels estudis de Condicionament Físic i Ensenyament i Animació Socioesportiva, a més d’altres itineraris esportius.",
+   "how": "Demana assessorament a secretaria sobre l’estudi concret, titulació o prova requerida, admissió i vacants. Consulta l’apartat de preinscripció 2026-2027. Les condicions canvien segons si es tracta d’un cicle d’FP o d’ensenyaments esportius.",
+   "contact": "C. Rosa Sensat, 1-11 · 972 367 489 · insrocagrossa@xtec.cat.",
+   "note": "No pressuposa inscripció oberta ni disponibilitat de plaça.",
+   "sources": [
+    [
+     "Centre i FP",
+     "https://agora.xtec.cat/insrocagrossa/"
+    ],
+    [
+     "Preinscripció 2026-2027",
+     "https://agora.xtec.cat/insrocagrossa/preinscripcions-i-matricula-curs-2026-27/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "L08",
+   "town": "L",
+   "kind": "cat",
+   "title": "Oficina de Català de Lloret de Mar",
+   "who": "Persones adultes que volen aprendre català, millorar-lo o practicar la conversa.",
+   "what": "Cursos del CPNL, orientació de nivell i Voluntariat per la llengua. Hi ha programació presencial de setembre a desembre de 2026 i oferta en línia.",
+   "how": "Consulta el nivell adequat, els períodes d’inscripció i els preus del curs. Si ja tens coneixements, informa’t sobre prova de nivell o validació d’un certificat. La programació publicada correspon a un trimestre ja iniciat.",
+   "contact": "C. Felicià Serra i Mont, 15 · 972 361 834 · lloret@cpnl.cat.",
+   "note": "Confirma la propera inscripció; evita reutilitzar dates d’altres anys.",
+   "sources": [
+    [
+     "Oficina i serveis",
+     "https://www.cpnl.cat/xarxa/cnlgirona/lloret/"
+    ],
+    [
+     "Oferta setembre-desembre 2026",
+     "https://www.cpnl.cat/xarxa/cnlgirona/lloret/oferta-de-cursos/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "L09",
+   "town": "L",
+   "kind": "digital",
+   "title": "COMPETIC del CFA Lloret de Mar",
+   "who": "Persones adultes que volen adquirir i acreditar competència digital.",
+   "what": "El centre anuncia COMPETIC 1, 2 i 3: treball amb documents, fulls de càlcul, informació digital i altres eines informàtiques.",
+   "how": "Contacta amb el CFA per valorar el nivell d’entrada, la modalitat i les places. Per a COMPETIC 3, la pàgina exigeix ACTIC mitjà o haver superat COMPETIC 2. Demana al centre informació sobre el certificat i les equivalències aplicables.",
+   "contact": "Pl. Pere Torrent, s/n · 972 362 020 · cfalloretdemar@xtec.cat.",
+   "note": "Curs formatiu amb admissió pròpia; confirma els horaris de l’oferta 2026-2027.",
+   "sources": [
+    [
+     "Programa COMPETIC",
+     "https://agora.xtec.cat/cfalloretdemar/ensenyaments/competencia-digital-competic/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "L10",
+   "town": "L",
+   "kind": "jov",
+   "title": "Punt d’Informació Juvenil El Puntet",
+   "who": "Joves que necessiten informació i assessorament per decidir el seu itinerari.",
+   "what": "Servei municipal gratuït sobre estudis reglats, cursos, idiomes, treball, autoocupació, oportunitats a l’estranger i altres qüestions juvenils.",
+   "how": "Truca, escriu o apropa’t al Puntet per explicar què necessites i concretar l’atenció. Pot ser la primera porta d’entrada quan encara no tens clar si continuar estudiant, formar-te en un ofici o cercar feina.",
+   "contact": "Av. de Vidreres, 58 · 972 372 268 · puntet@lloret.cat.",
+   "note": "Confirma l’horari i la disponibilitat abans de desplaçar-t’hi; una consulta no implica l’accés automàtic a un programa.",
+   "sources": [
+    [
+     "PIJ El Puntet",
+     "https://www.lloret.cat/ca/seccions/joventut/pij-el-puntet"
+    ]
+   ]
+  },
+  {
+   "id": "L11",
+   "town": "L",
+   "kind": "tast",
+   "title": "Programa municipal Tastets d’Ofici",
+   "who": "Joves de 15 a 24 anys que no estudien o estan definint el seu futur formatiu i professional.",
+   "what": "Orientació i aproximació pràctica als oficis. L’edició de tardor de 2026 treballa imatge personal i atenció al client i auxiliar de manteniment.",
+   "how": "Consulta al Puntet o al SOM les properes edicions i les condicions de participació. La notícia municipal del 21 d’octubre explica una edició ja començada amb 21 participants; no acredita places disponibles.",
+   "contact": "Informació inicial al Puntet: 972 372 268 · puntet@lloret.cat.",
+   "note": "Programa amb edicions concretes; cal confirmar la següent convocatòria.",
+   "sources": [
+    [
+     "Edició de tardor 2026",
+     "https://www.lloret.cat/ca/ajuntament/comunicacio-i-publicacions/notes-de-premsa/lloret-de-mar-posa-en-marxa-una-nova-edicio-del-programa-2018tastets-d2019ofici2019-amb-la-participacio-de-21-joves"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "L12",
+   "town": "L",
+   "kind": "bib",
+   "title": "Biblioteca Municipal de Lloret de Mar",
+   "who": "Persones que necessiten espai d’estudi, informació, ordinador o connexió a Internet.",
+   "what": "Consulta de llibres i recursos per estudiar. Pregunta pels espais i serveis disponibles.",
+   "how": "Per als ordinadors i el Wi-Fi cal donar-se d’alta al taulell amb DNI, NIE o passaport. Els menors de 14 anys necessiten autorització. Consulta disponibilitat i normes abans d’utilitzar els equips.",
+   "contact": "Pl. Pere Torrent, s/n · 972 349 055 · biblioteca@lloret.cat.",
+   "sources": [
+    [
+     "Biblioteca",
+     "https://www.lloret.cat/ca/seccions/biblioteca-municipal"
+    ],
+    [
+     "Accés informàtic",
+     "https://www.lloret.cat/ca/seccions/biblioteca-municipal/acces-al-servei-informatic"
+    ],
+    [
+     "Avís per les pluges",
+     "https://www.lloret.cat/ca/ajuntament/comunicacio-i-publicacions/notes-de-premsa/els-jardins-de-santa-clotilde-la-piscina-i-el-turo-rodo-equipaments-municipals-tancats-per-les-afectacions-de-pluges"
+    ]
+   ],
+   "alert": "El recull avisava d’afectacions a l’edifici. Confirma la situació actual abans de desplaçar-t’hi."
+  },
+  {
+   "id": "L13",
+   "town": "L",
+   "kind": "sioas",
+   "title": "ASPRONIS SIOAS a Lloret de Mar",
+   "who": "Persones amb discapacitat o trastorns de salut mental que necessiten suport per accedir al treball.",
+   "what": "Orientació, formació en competències laborals, acompanyament a la inserció i suport per trobar i mantenir feina.",
+   "how": "Contacta primer amb l’equip perquè valori el perfil, expliqui els requisits del programa i concerti la visita. El directori de l’entitat situa l’atenció SIOAS de Lloret al Puntet de Fenals.",
+   "contact": "El Puntet de Fenals, c. del Pla de Fanals, 16-18 · 937 654 620 · sil@aspronis.com.",
+   "note": "La consulta inicial no implica admissió automàtica ni oferta d’un lloc de treball.",
+   "sources": [
+    [
+     "Orientació i inserció",
+     "https://www.aspronis.com/formacio-i-insercio/orientacio-i-insercio/"
+    ],
+    [
+     "Contacte i ubicació local",
+     "https://www.aspronis.com/la-fundacio/aspronis-qui-som/contactans/"
+    ]
+   ]
+  },
+  {
+   "id": "L14",
+   "town": "L",
+   "kind": "oac",
+   "title": "Oficina d’Informació i Atenció Ciutadana de Lloret",
+   "who": "Ciutadania que necessita informació, documents o tràmits municipals.",
+   "what": "Informació de serveis, gestió de sol·licituds i derivació als departaments competents. També tramita el certificat digital idCAT per operar amb les administracions.",
+   "how": "Consulta el tràmit i la documentació requerida abans de demanar cita prèvia. Porta la identificació necessària i comprova si pots fer la gestió telemàticament. És una porta d’entrada útil per resoldre tràmits que poden condicionar l’accés a cursos o serveis.",
+   "contact": "Pl. de la Vila, 1, baixos · 972 361 800 · oiac@lloret.cat.",
+   "note": "La pàgina d’atenció presencial indica que cal cita prèvia.",
+   "sources": [
+    [
+     "Serveis OIAC",
+     "https://www.lloret.cat/ca/seccions/atencio-ciutadana-oiac"
+    ],
+    [
+     "Ubicació i cita",
+     "https://www.lloret.cat/ca/seccions/atencio-ciutadana-oiac/ubicacio-i-horaris"
+    ],
+    [
+     "Directori municipal",
+     "https://www.lloret.cat/ca/el-municipi/atencio-al-ciutada/directori-telefonic"
+    ]
+   ]
+  },
+  {
+   "id": "L15",
+   "town": "L",
+   "kind": "social",
+   "title": "Serveis Socials Bàsics i OAC 360 Social de Lloret",
+   "who": "Persones o famílies amb necessitats socials que afecten l’autonomia, els estudis o l’accés a la feina.",
+   "what": "Informació, orientació i valoració social; accés a recursos i suport davant dificultats econòmiques, dependència o altres situacions de vulnerabilitat.",
+   "how": "Contacta amb OAC 360 Social per explicar la necessitat, resoldre consultes administratives o concertar l’atenció professional. Confirma el punt d’entrada i la documentació abans de desplaçar-t’hi.",
+   "contact": "C. Torrentó, 22-24, 2a planta, segons la fitxa de serveis bàsics · 872 224 600 · oac360social@lloret.cat.",
+   "note": "Els recursos i les prestacions requereixen valoració de cada situació.",
+   "sources": [
+    [
+     "Servei Bàsic d’Atenció Social",
+     "https://www.lloret.cat/ca/seccions/benestar-i-familia2/serveis-basics/titol1"
+    ],
+    [
+     "Contacte actual",
+     "https://www.lloret.cat/ca/seccions/benestar-i-familia2/serveis-basics/ubicacio-i-contacte"
+    ]
+   ]
+  },
+  {
+   "id": "L16",
+   "town": "L",
+   "kind": "feina",
+   "title": "Feina Activa",
+   "who": "Persones candidates.",
+   "what": "Ofertes laborals del portal del SOC.",
+   "how": "Cerca per ocupació i municipi; registra el perfil per presentar candidatures. El registre del portal és independent de la demanda d’ocupació.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Portal",
+     "https://feinaactiva.gencat.cat/ca/home"
+    ]
+   ]
+  },
+  {
+   "id": "L17",
+   "town": "L",
+   "kind": "cidoportal",
+   "title": "CIDO Ocupació pública",
+   "who": "Persones interessades en places i borses públiques.",
+   "what": "Cercador de convocatòries de les administracions de Catalunya.",
+   "how": "Filtra per territori i titulació. Consulta les bases i el termini de cada procés.",
+   "contact": "Diputació de Barcelona, en línia.",
+   "sources": [
+    [
+     "Convocatòries",
+     "https://cido.diba.cat/oposicions"
+    ],
+    [
+     "Com participar",
+     "https://www.diba.cat/ca/web/fem-ho-facil/proces-selectiu"
+    ]
+   ]
+  },
+  {
+   "id": "L18",
+   "town": "L",
+   "kind": "socform",
+   "title": "Cercador de formació del SOC",
+   "who": "Persones que volen millorar competències.",
+   "what": "Cursos, especialitats i centres.",
+   "how": "Cerca al municipi i rodalia; confirma dates, places i requisits amb l’entitat. Un centre acreditat pot no tenir inscripció oberta.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cercador SOC",
+     "https://serveiocupacio.gencat.cat/ca/persones/vull-formar-me/cercadors-formacio-especialitats/cercador-integrat"
+    ]
+   ]
+  },
+  {
+   "id": "L19",
+   "town": "L",
+   "kind": "sepe",
+   "title": "SEPE Prestacions per desocupació",
+   "who": "Persones que consulten prestacions o subsidis.",
+   "what": "Informació i tràmits de protecció per atur.",
+   "how": "Consulta requisits i cita al SEPE. La demanda d’ocupació es gestiona al SOC; són tràmits diferenciats.",
+   "contact": "Seu electrònica del SEPE.",
+   "sources": [
+    [
+     "Cita i tràmits",
+     "https://sede.sepe.gob.es/portalSede/es/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa"
+    ]
+   ]
+  },
+  {
+   "id": "L20",
+   "town": "L",
+   "kind": "tria",
+   "title": "Tria Educativa",
+   "who": "Persones que han de triar estudis.",
+   "what": "Informació sobre FP, PFI, itineraris i vies d’accés.",
+   "how": "Compara estudis i centres; confirma oferta i admissió amb secretaria.",
+   "contact": "Generalitat, en línia.",
+   "sources": [
+    [
+     "Formació professional",
+     "https://triaeducativa.gencat.cat/ca/fp/"
+    ]
+   ]
+  },
+  {
+   "id": "L21",
+   "town": "L",
+   "kind": "ioc",
+   "title": "IOC Institut Obert de Catalunya",
+   "who": "Persones que necessiten estudiar a distància.",
+   "what": "Estudis oficials amb activitats presencials segons programa.",
+   "how": "Consulta el calendari vigent de l’IOC i comprova quines proves, pràctiques o sessions són presencials.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "FP i calendari",
+     "https://ioc.xtec.cat/educacio/estudis/cicles-formatius-de-formacio-professional/"
+    ],
+    [
+     "Preinscripció",
+     "https://ioc.xtec.cat/educacio/inici-de-la-preinscripcio-a-fp-amb-orientacions-individuals-disponibles/"
+    ]
+   ],
+   "alert": "Els terminis de preinscripció del novembre de 2026 ja han passat."
+  },
+  {
+   "id": "L22",
+   "town": "L",
+   "kind": "fpca",
+   "title": "Agència FPCAT Acreditació de competències",
+   "who": "Persones amb experiència o formació no reconeguda oficialment.",
+   "what": "Assessorament i avaluació de competències professionals.",
+   "how": "Inscripció tot l’any; revisa requisits i justificants. Acreditar competències no atorga automàticament un títol complet.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Servei",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar"
+    ],
+    [
+     "Requisits",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar/requisits-dadmissio-i-verificacio-documental-del-servei-dacreditacio"
+    ]
+   ]
+  },
+  {
+   "id": "L23",
+   "town": "L",
+   "kind": "continua",
+   "title": "Consorci per a la Formació Contínua",
+   "who": "Principalment persones treballadores en actiu.",
+   "what": "Cursos subvencionats; algunes accions admeten persones aturades.",
+   "how": "Cerca modalitat i territori; inscriu-te amb l’entitat organitzadora i confirma requisits.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cursos del Consorci",
+     "https://conforcat.gencat.cat/ca/Treballadors/cercador-cursos-del-consorci/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "L24",
+   "town": "L",
+   "kind": "fundae",
+   "title": "FUNDAE Formació a través de l’empresa",
+   "who": "Persones assalariades.",
+   "what": "Formació organitzada per l’empresa i gratuïta per al participant.",
+   "how": "Planteja la necessitat a Recursos Humans. L’empresa ha de comprovar les condicions per gestionar bonificacions.",
+   "contact": "Empresa i FUNDAE.",
+   "sources": [
+    [
+     "Iniciatives",
+     "https://www.fundae.es/formacion/iniciativas/iniciativas"
+    ],
+    [
+     "Condicions",
+     "https://www.fundae.es/empresas/home/como-bonificarte/bonificaci%C3%B3n-acciones-programadas"
+    ]
+   ]
+  },
+  {
+   "id": "L25",
+   "town": "L",
+   "kind": "efundae",
+   "title": "eFundae i Digitalízate",
+   "who": "Persones ocupades o en recerca de feina.",
+   "what": "Formació i recursos digitals gratuïts en línia.",
+   "how": "Revisa registre, durada i certificat final. Un certificat d’aprofitament no equival a un títol d’FP.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Recursos FUNDAE",
+     "https://www.fundae.es/trabajadores"
+    ],
+    [
+     "Digitalízate",
+     "https://experienciafundae.es/digitalizate/1"
+    ]
+   ]
+  },
+  {
+   "id": "L26",
+   "town": "L",
+   "kind": "actic",
+   "title": "ACTIC Acreditació digital",
+   "who": "Persones que volen demostrar coneixements digitals.",
+   "what": "Informació d’acreditació, inscripció i centres col·laboradors.",
+   "how": "Consulta temari, requisits, taxes i centres abans d’inscriure’t.",
+   "contact": "Portal oficial ACTIC.",
+   "sources": [
+    [
+     "Informació i accés",
+     "https://actic.gencat.cat/ca/"
+    ]
+   ]
+  },
+  {
+   "id": "P01",
+   "town": "P",
+   "kind": "slo",
+   "title": "Servei Local d’Ocupació de Palafolls",
+   "who": "Persones empadronades a Palafolls en situació d’atur o que volen millorar la seva ocupació.",
+   "what": "Servei públic gratuït d’orientació, itineraris personalitzats, informació formativa i intermediació amb empreses mitjançant XALOC.",
+   "how": "Demana primera cita per inscriure’t i confirmar la documentació. Després mantén actualitzades les dades curriculars i consulta les ofertes adequades al perfil. L’atenció presencial es programa amb cita prèvia.",
+   "contact": "Pl. Major, 11 · 937 620 043 · ocupacio@palafolls.cat.",
+   "note": "La inscripció municipal i l’alta com a demandant al SOC són gestions diferents.",
+   "sources": [
+    [
+     "Servei i cita",
+     "https://www.palafolls.cat/serveis/servei-local-docupacio"
+    ],
+    [
+     "Orientació i borsa",
+     "https://www.palafolls.cat/serveis/servei-local-docupacio/informacio-del-servei"
+    ]
+   ]
+  },
+  {
+   "id": "P02",
+   "town": "P",
+   "kind": "socma",
+   "title": "Oficina de Treball de l’Alt Maresme",
+   "who": "Persones de Palafolls que necessiten gestionar la demanda d’ocupació i accedir als serveis del SOC.",
+   "what": "Inscripció i gestions de la demanda, orientació i informació sobre formació i programes ocupacionals. El directori oficial inclou Palafolls dins dels municipis que atén.",
+   "how": "Es recomana demanar cita abans de desplaçar-te a Pineda de Mar. Revisa la data de renovació del DARDO. Per consultar el cobrament de prestacions o subsidis cal acudir als canals del SEPE.",
+   "contact": "C. de l’Anoia, s/n, Edifici Innova, Pineda de Mar · 930 886 200 · otg_altmaresme.soc@gencat.cat.",
+   "note": "Servei de referència situat fora de Palafolls.",
+   "sources": [
+    [
+     "Directori d’oficines SOC",
+     "https://serveiocupacio.gencat.cat/ca/soc/com-ens-organitzem/oficines-treball/cercador-doficines-de-treball/"
+    ]
+   ]
+  },
+  {
+   "id": "P03",
+   "town": "P",
+   "kind": "cido",
+   "title": "Selecció de personal de l’Ajuntament de Palafolls",
+   "who": "Persones interessades en places municipals, borses o altres processos selectius.",
+   "what": "Canal oficial per consultar les convocatòries, les bases i els anuncis de cada procés, i tramitar la participació.",
+   "how": "Comença per l’anunci de l’e-Tauler i llegeix les bases: termini, titulació, català, documentació i taxes si escau. Utilitza el formulari normalitzat. La tramitació pot ser electrònica o presencial amb cita a l’OAC, segons les condicions del procediment.",
+   "contact": "Ajuntament, pl. Major, 11 · 937 620 043.",
+   "note": "És un canal diferent de la borsa d’intermediació del Servei Local d’Ocupació.",
+   "sources": [
+    [
+     "Tràmit de selecció de personal",
+     "https://seu-e.cat/ca/web/palafolls/tramits-i-gestions/-/tramits/tramit/18370216"
+    ],
+    [
+     "Recursos Humans",
+     "https://www.palafolls.cat/ajuntament/arees-i-regidories/regidoria-de-recursos-humans"
+    ]
+   ]
+  },
+  {
+   "id": "P04",
+   "town": "P",
+   "kind": "moli",
+   "title": "Fundació El Molí d’en Puigvert",
+   "who": "Especialment persones amb trastorns de salut mental que necessiten preparació o acompanyament laboral.",
+   "what": "Formació, seguiment i suport per millorar competències i incorporar-se al treball. L’entitat disposa de servei prelaboral, Centre Especial de Treball i inserció a l’empresa ordinària.",
+   "how": "Contacta amb la fundació perquè valori el perfil, el programa adequat i les condicions d’admissió. Pregunta pels requisits, les possibles derivacions professionals i les places disponibles abans d’iniciar cap tràmit.",
+   "contact": "C. Gorg El Molí d’en Puigvert, 1, Palafolls · 931 155 060 · info@fundaciomoli.org.",
+   "note": "El contacte no implica l’admissió automàtica a un programa o lloc de treball.",
+   "sources": [
+    [
+     "Finalitat i serveis",
+     "https://www.fundaciomoli.org/fundacio/"
+    ],
+    [
+     "Contacte",
+     "https://www.fundaciomoli.org/contacte/"
+    ]
+   ]
+  },
+  {
+   "id": "P05",
+   "town": "P",
+   "kind": "sil",
+   "title": "Fundació ASPRONIS Servei d’Inserció Laboral",
+   "who": "Persones en situació de vulnerabilitat laboral, incloses persones amb discapacitat o trastorns de salut mental.",
+   "what": "Orientació, formació en habilitats laborals, mediació amb empreses i treball amb suport per aconseguir i mantenir una feina.",
+   "how": "Contacta amb el SIL perquè valori el perfil i el lloc d’atenció. El directori situa aquest servei a Malgrat de Mar; el centre d’ASPRONIS de Palafolls té altres funcions assistencials i residencials.",
+   "contact": "SIL: 937 654 620 · sil@aspronis.com. Serveis centrals: av. Sanllehí i Bosch, 12-14, Malgrat de Mar.",
+   "note": "Recurs territorial amb atenció laboral a confirmar fora de Palafolls.",
+   "sources": [
+    [
+     "Orientació i inserció",
+     "https://www.aspronis.com/formacio-i-insercio/orientacio-i-insercio/"
+    ],
+    [
+     "Directori de contactes",
+     "https://www.aspronis.com/la-fundacio/aspronis-qui-som/contactans/"
+    ]
+   ]
+  },
+  {
+   "id": "P06",
+   "town": "P",
+   "kind": "empresa",
+   "title": "Promoció Econòmica i suport a l’emprenedoria",
+   "who": "Persones que volen crear una activitat econòmica i empreses o comerços del municipi.",
+   "what": "Informació i primera orientació per a projectes empresarials, suport al teixit productiu i accés als canals de tràmits de l’activitat econòmica.",
+   "how": "Demana cita amb Promoció Econòmica per exposar la idea i els dubtes sobre la posada en marxa. Consulta la Finestreta Única Empresarial per identificar els tràmits. Confirma el lloc d’atenció: la pàgina municipal actual situa el servei a l’Ajuntament.",
+   "contact": "Pl. Major, 11 · 937 620 043 · promoeco@palafolls.cat.",
+   "note": "El directori Serveis per Emprendre manté una adreça i un correu diferents; prioritza el contacte municipal actual.",
+   "sources": [
+    [
+     "Promoció Econòmica",
+     "https://www.palafolls.cat/serveis/promocio-economica"
+    ],
+    [
+     "Finestreta Única Empresarial",
+     "https://seu-e.cat/es/web/palafolls/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue"
+    ]
+   ]
+  },
+  {
+   "id": "P07",
+   "town": "P",
+   "kind": "adults",
+   "title": "Tallers municipals de català i aprenentatge per a adults",
+   "who": "Persones nouvingudes d’origen estranger empadronades a Palafolls; també persones empadronades de 65 anys o més per al taller digital.",
+   "what": "Oferta 2026-2027: Parlem Espai de conversa, De la A a la Z en català i Naveguem per Internet. Aquest últim és específic per a persones de 65 anys o més.",
+   "how": "El termini inicial va ser del 14 al 27 de setembre de 2026. Consulta a Educació les vacants o la propera edició i com presentar la sol·licitud per la seu o l’OAC.",
+   "contact": "Àrea d’Educació · 937 620 611 · ensenyament@palafolls.cat.",
+   "note": "Cal confirmar places i inscripció fora del termini inicial.",
+   "sources": [
+    [
+     "Oferta 2026-2027 i requisits",
+     "https://www.palafolls.cat/actualitat/noticies/sobren-les-inscripcions-pels-tallers-formatius-2026-2027"
+    ],
+    [
+     "Educació",
+     "https://www.palafolls.cat/serveis/educacio"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "P08",
+   "town": "P",
+   "kind": "fp",
+   "title": "Institut Font del Ferro",
+   "who": "Alumnat de secundària i persones que valoren continuar l’itinerari acadèmic al municipi.",
+   "what": "Centre públic local amb ESO i batxillerat. L’orientació del centre ajuda l’alumnat a valorar les opcions postobligatòries i les vies per continuar estudiant.",
+   "how": "Contacta amb secretaria o l’equip d’orientació per consultar ensenyaments, admissió i calendari. Per estudiar un cicle d’FP, compara els centres de municipis propers a Tria Educativa i confirma la via d’accés amb el centre escollit.",
+   "contact": "Camí de la Ciutadella, s/n · 937 652 223.",
+   "note": "L’oferta oficial consultada correspon a ESO i batxillerat; no s’hi atribueixen cicles d’FP.",
+   "sources": [
+    [
+     "Institut",
+     "https://agora.xtec.cat/iespalafolls/"
+    ],
+    [
+     "Fitxa municipal",
+     "https://www.palafolls.cat/el-poble/equipaments-municipals/institut-font-del-ferro"
+    ]
+   ]
+  },
+  {
+   "id": "P09",
+   "town": "P",
+   "kind": "jov",
+   "title": "Local Jove Can Batlle",
+   "who": "Adolescents i joves que necessiten un punt de referència i informació sobre activitats i recursos.",
+   "what": "Equipament juvenil amb sala d’ordinadors, espais de treball i activitats formatives. És un punt de contacte per orientar els primers passos cap als serveis educatius i d’ocupació.",
+   "how": "Contacta amb Can Batlle per conèixer les activitats i les inscripcions actuals.",
+   "contact": "C. de les Vilanes / c. Camí del Castell · 670 052 653 · plf.joventut@palafolls.cat.",
+   "sources": [
+    [
+     "Can Batlle",
+     "https://www.palafolls.cat/el-poble/equipaments-municipals/can-batlle-local-de-joves"
+    ],
+    [
+     "Taller de currículum",
+     "https://www.palafolls.cat/actualitat/noticies/nova-proposta-per-facilitar-lacces-dels-joves-de-palafolls-al-mon-laboral"
+    ]
+   ],
+   "alert": "El taller de currículum del 10 de novembre de 2026 ja es va fer."
+  },
+  {
+   "id": "P10",
+   "town": "P",
+   "kind": "jovocup",
+   "title": "Suport a l’Ocupació Juvenil del Maresme",
+   "who": "Joves de 16 a 29 anys del Maresme que necessiten suport per continuar estudiant o accedir al món laboral.",
+   "what": "Orientació individualitzada, mentoria i acompanyament per definir un itinerari formatiu o professional. El programa comarcal té presència a Palafolls i col·labora amb Joventut.",
+   "how": "Demana informació a Can Batlle o emplena el formulari del servei comarcal. Explica la situació educativa i laboral perquè l’equip valori l’accés i el suport necessari. Confirma amb l’equip el punt i el calendari d’atenció a Palafolls.",
+   "contact": "Contacte local de Joventut: 670 052 653 · plf.joventut@palafolls.cat. Formulari al web comarcal.",
+   "note": "Confirma els requisits del programa amb l’equip comarcal.",
+   "sources": [
+    [
+     "Servei i formulari",
+     "https://www.ccmaresme.cat/emprenedoria-empresa-ocupacio/ocupacio-juvenil/"
+    ],
+    [
+     "Perfil i acompanyament",
+     "https://www.ccmaresme.cat/contacte-ocupacio-juvenil-maresme/"
+    ]
+   ]
+  },
+  {
+   "id": "P11",
+   "town": "P",
+   "kind": "bib",
+   "title": "Biblioteca Enric Miralles",
+   "who": "Ciutadania que vol consultar recursos bibliogràfics, activitats o alternatives del servei bibliotecari.",
+   "what": "Consulta de llibres i recursos per estudiar. Pregunta pels espais i serveis disponibles.",
+   "how": "Contacta per saber quines activitats o serveis alternatius funcionen i en quin espai. Comprova l’avís de Biblioteca Virtual abans de desplaçar-te. No es pot donar per disponible ara la sala d’estudi o l’accés presencial als ordinadors.",
+   "contact": "Parc de les Esplanes, s/n · 937 657 908 · b.palafolls.em@diba.cat.",
+   "sources": [
+    [
+     "Avís actual de tancament",
+     "https://bibliotecavirtual.diba.cat/ca/palafolls-biblioteca-enric-miralles"
+    ],
+    [
+     "Fitxa municipal",
+     "https://www.palafolls.cat/el-poble/equipaments-municipals/biblioteca-enric-miralles"
+    ]
+   ],
+   "alert": "El recull avisava d’afectacions a l’edifici. Confirma la situació actual abans de desplaçar-t’hi."
+  },
+  {
+   "id": "P12",
+   "town": "P",
+   "kind": "oac",
+   "title": "Oficina d’Atenció Ciutadana i seu electrònica",
+   "who": "Persones que necessiten informació o suport per presentar tràmits municipals.",
+   "what": "Accés a informació, registre i tramitació de serveis municipals per canals presencials, telefònics i telemàtics. És útil per presentar sol·licituds de formació o participar en convocatòries.",
+   "how": "Identifica el tràmit i la documentació necessària. Per a l’atenció presencial cal cita prèvia, que es pot demanar al portal municipal. Confirma la identificació electrònica requerida si optes per la via telemàtica i conserva el justificant de registre.",
+   "contact": "Pl. Major, 11, planta baixa · 937 620 043 · palafolls@palafolls.cat.",
+   "note": "L’OAC orienta sobre el procediment; els requisits i terminis depenen de cada tràmit.",
+   "sources": [
+    [
+     "Oficina OAC",
+     "https://www.palafolls.cat/el-poble/equipaments-municipals/oac-oficina-datencio-ciutadana"
+    ],
+    [
+     "Cita prèvia",
+     "https://citaprevia.palafolls.cat/"
+    ]
+   ]
+  },
+  {
+   "id": "P13",
+   "town": "P",
+   "kind": "social",
+   "title": "Serveis Socials de Palafolls",
+   "who": "Persones i famílies del municipi amb necessitats socials o situacions de vulnerabilitat.",
+   "what": "Informació, orientació, valoració i acompanyament sobre recursos, prestacions i serveis. Pot ajudar a abordar dificultats personals o familiars que condicionen la participació en estudis o feina.",
+   "how": "Demana cita i explica la necessitat perquè es valori el suport adequat. Confirma el lloc de la visita al telèfon del servei: el Punt d’Informació de Francesc Macià figura com a equipament d’atenció social.",
+   "contact": "937 620 824 · serveissocials@palafolls.cat. Punt d’Informació: c. Francesc Macià, 1.",
+   "note": "L’accés a ajuts o prestacions requereix una valoració i les condicions específiques de cada recurs.",
+   "sources": [
+    [
+     "Servei i contacte",
+     "https://www.palafolls.cat/serveis/serveis-socials"
+    ],
+    [
+     "Punt d’Informació",
+     "https://www.palafolls.cat/el-poble/equipaments-municipals/punt-dinformacio"
+    ]
+   ]
+  },
+  {
+   "id": "P14",
+   "town": "P",
+   "kind": "feina",
+   "title": "Feina Activa",
+   "who": "Persones candidates.",
+   "what": "Ofertes laborals del portal del SOC.",
+   "how": "Cerca per ocupació i municipi; registra el perfil per presentar candidatures. El registre del portal és independent de la demanda d’ocupació.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Portal",
+     "https://feinaactiva.gencat.cat/ca/home"
+    ]
+   ]
+  },
+  {
+   "id": "P15",
+   "town": "P",
+   "kind": "cidoportal",
+   "title": "CIDO Ocupació pública",
+   "who": "Persones interessades en places i borses públiques.",
+   "what": "Cercador de convocatòries de les administracions de Catalunya.",
+   "how": "Filtra per territori i titulació. Consulta les bases i el termini de cada procés.",
+   "contact": "Diputació de Barcelona, en línia.",
+   "sources": [
+    [
+     "Convocatòries",
+     "https://cido.diba.cat/oposicions"
+    ],
+    [
+     "Com participar",
+     "https://www.diba.cat/ca/web/fem-ho-facil/proces-selectiu"
+    ]
+   ]
+  },
+  {
+   "id": "P16",
+   "town": "P",
+   "kind": "socform",
+   "title": "Cercador de formació del SOC",
+   "who": "Persones que volen millorar competències.",
+   "what": "Cursos, especialitats i centres.",
+   "how": "Cerca al municipi i rodalia; confirma dates, places i requisits amb l’entitat. Un centre acreditat pot no tenir inscripció oberta.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cercador SOC",
+     "https://serveiocupacio.gencat.cat/ca/persones/vull-formar-me/cercadors-formacio-especialitats/cercador-integrat"
+    ]
+   ]
+  },
+  {
+   "id": "P17",
+   "town": "P",
+   "kind": "sepe",
+   "title": "SEPE Prestacions per desocupació",
+   "who": "Persones que consulten prestacions o subsidis.",
+   "what": "Informació i tràmits de protecció per atur.",
+   "how": "Consulta requisits i cita al SEPE. La demanda d’ocupació es gestiona al SOC; són tràmits diferenciats.",
+   "contact": "Seu electrònica del SEPE.",
+   "sources": [
+    [
+     "Cita i tràmits",
+     "https://sede.sepe.gob.es/portalSede/es/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa"
+    ]
+   ]
+  },
+  {
+   "id": "P18",
+   "town": "P",
+   "kind": "tria",
+   "title": "Tria Educativa",
+   "who": "Persones que han de triar estudis.",
+   "what": "Informació sobre FP, PFI, itineraris i vies d’accés.",
+   "how": "Compara estudis i centres; confirma oferta i admissió amb secretaria.",
+   "contact": "Generalitat, en línia.",
+   "sources": [
+    [
+     "Formació professional",
+     "https://triaeducativa.gencat.cat/ca/fp/"
+    ]
+   ]
+  },
+  {
+   "id": "P19",
+   "town": "P",
+   "kind": "ioc",
+   "title": "IOC Institut Obert de Catalunya",
+   "who": "Persones que necessiten estudiar a distància.",
+   "what": "Estudis oficials amb activitats presencials segons programa.",
+   "how": "Consulta el calendari vigent de l’IOC i comprova quines proves, pràctiques o sessions són presencials.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "FP i calendari",
+     "https://ioc.xtec.cat/educacio/estudis/cicles-formatius-de-formacio-professional/"
+    ],
+    [
+     "Preinscripció",
+     "https://ioc.xtec.cat/educacio/inici-de-la-preinscripcio-a-fp-amb-orientacions-individuals-disponibles/"
+    ]
+   ],
+   "alert": "Els terminis de preinscripció del novembre de 2026 ja han passat."
+  },
+  {
+   "id": "P20",
+   "town": "P",
+   "kind": "fpca",
+   "title": "Agència FPCAT Acreditació de competències",
+   "who": "Persones amb experiència o formació no reconeguda oficialment.",
+   "what": "Assessorament i avaluació de competències professionals.",
+   "how": "Inscripció tot l’any; revisa requisits i justificants. Acreditar competències no atorga automàticament un títol complet.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Servei",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar"
+    ],
+    [
+     "Requisits",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar/requisits-dadmissio-i-verificacio-documental-del-servei-dacreditacio"
+    ]
+   ]
+  },
+  {
+   "id": "P21",
+   "town": "P",
+   "kind": "continua",
+   "title": "Consorci per a la Formació Contínua",
+   "who": "Principalment persones treballadores en actiu.",
+   "what": "Cursos subvencionats; algunes accions admeten persones aturades.",
+   "how": "Cerca modalitat i territori; inscriu-te amb l’entitat organitzadora i confirma requisits.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cursos del Consorci",
+     "https://conforcat.gencat.cat/ca/Treballadors/cercador-cursos-del-consorci/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "P22",
+   "town": "P",
+   "kind": "fundae",
+   "title": "FUNDAE Formació a través de l’empresa",
+   "who": "Persones assalariades.",
+   "what": "Formació organitzada per l’empresa i gratuïta per al participant.",
+   "how": "Planteja la necessitat a Recursos Humans. L’empresa ha de comprovar les condicions per gestionar bonificacions.",
+   "contact": "Empresa i FUNDAE.",
+   "sources": [
+    [
+     "Iniciatives",
+     "https://www.fundae.es/formacion/iniciativas/iniciativas"
+    ],
+    [
+     "Condicions",
+     "https://www.fundae.es/empresas/home/como-bonificarte/bonificaci%C3%B3n-acciones-programadas"
+    ]
+   ]
+  },
+  {
+   "id": "P23",
+   "town": "P",
+   "kind": "efundae",
+   "title": "eFundae i Digitalízate",
+   "who": "Persones ocupades o en recerca de feina.",
+   "what": "Formació i recursos digitals gratuïts en línia.",
+   "how": "Revisa registre, durada i certificat final. Un certificat d’aprofitament no equival a un títol d’FP.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Recursos FUNDAE",
+     "https://www.fundae.es/trabajadores"
+    ],
+    [
+     "Digitalízate",
+     "https://experienciafundae.es/digitalizate/1"
+    ]
+   ]
+  },
+  {
+   "id": "P24",
+   "town": "P",
+   "kind": "actic",
+   "title": "ACTIC Acreditació digital",
+   "who": "Persones que volen demostrar coneixements digitals.",
+   "what": "Informació d’acreditació, inscripció i centres col·laboradors.",
+   "how": "Consulta temari, requisits, taxes i centres abans d’inscriure’t.",
+   "contact": "Portal oficial ACTIC.",
+   "sources": [
+    [
+     "Informació i accés",
+     "https://actic.gencat.cat/ca/"
+    ]
+   ]
+  },
+  {
+   "id": "T01",
+   "town": "T",
+   "kind": "slo",
+   "title": "Servei Local d’Ocupació de Tordera",
+   "who": "Persones en atur i treballadores que volen millorar l’ocupabilitat.",
+   "what": "Informació, orientació laboral, assessorament sobre currículum i entrevistes, borsa de treball i formació.",
+   "how": "Demanar entrevista mitjançant el formulari municipal. És aconsellable portar el currículum, la vida laboral i els certificats de formació.",
+   "contact": "Camí Ral, 174. Tel. 937 650 414. ocupacio@tordera.cat.",
+   "note": "La fitxa general de l’equipament indica Camí Ral, 176; confirmar el punt d’atenció abans d’anar-hi.",
+   "sources": [
+    [
+     "Servei Local d’Ocupació",
+     "https://www.tordera.cat/serveis-i-tramits/servei-local-docupacio"
+    ],
+    [
+     "Sol·licitar entrevista",
+     "https://www.tordera.cat/287-formularis/formulari-dinscripcio-sollicitud-datencio-al-servei-local-docupacio/"
+    ]
+   ]
+  },
+  {
+   "id": "T02",
+   "town": "T",
+   "kind": "borsa",
+   "title": "Borsa de treball de Tordera",
+   "who": "Persones que busquen feina o volen canviar d’ocupació i empreses que necessiten personal.",
+   "what": "Atenció individualitzada, contacte entre persones candidates i empreses i consulta d’ofertes de Tordera i del seu entorn.",
+   "how": "Contactar amb el Servei Local d’Ocupació per formalitzar l’alta i conèixer el procediment de candidatura. El web municipal enllaça les ofertes de la Xarxa Xaloc.",
+   "contact": "Camí Ral, 174. Tel. 937 650 414. ocupacio@tordera.cat.",
+   "note": "Les ofertes i els requisits canvien; comprovar cada vacant abans de presentar-s’hi.",
+   "sources": [
+    [
+     "Borsa de treball",
+     "https://www.tordera.cat/serveis-i-tramits/borsa-de-treball"
+    ]
+   ]
+  },
+  {
+   "id": "T03",
+   "town": "T",
+   "kind": "socma",
+   "title": "Oficina de Treball de l’Alt Maresme",
+   "who": "Persones que han d’inscriure’s o gestionar la demanda d’ocupació i accedir als serveis del SOC.",
+   "what": "Orientació, demanda d’ocupació, certificats, recerca de feina i informació sobre formació.",
+   "how": "És l’oficina del SOC que gestiona Tordera, segons el directori oficial. Demanar cita per a l’atenció presencial.",
+   "contact": "Carrer de l’Anoia, s/n, edifici Innova, Pineda de Mar. Tel. 930 886 200. otg_altmaresme.soc@gencat.cat.",
+   "note": "Les prestacions i els subsidis d’atur es tramiten amb el SEPE.",
+   "sources": [
+    [
+     "Oficina de Treball de l’Alt Maresme",
+     "https://sac.gencat.cat/sacgencat/AppJava/organisme_fitxa.jsp?codi=9181"
+    ]
+   ]
+  },
+  {
+   "id": "T04",
+   "town": "T",
+   "kind": "empresa",
+   "title": "Empresa i emprenedoria de Tordera",
+   "who": "Persones emprenedores, autònomes i empreses del municipi.",
+   "what": "Assessorament sobre la idea de negoci i el pla d’empresa, finançament, ajuts, gestió i constitució d’empreses o altes d’autònoms mitjançant el Punt PAE.",
+   "how": "Demanar assessorament al Departament de Promoció Econòmica i concretar una visita.",
+   "contact": "Tel. 937 642 816. promocioeconomica@tordera.cat. Seu de Promoció Econòmica: Camí Ral, 176.",
+   "note": "Els ajuts depenen de convocatòries i requisits; confirmar el punt d’atenció perquè altres pàgines indiquen el número 174.",
+   "sources": [
+    [
+     "Empresa i emprenedoria",
+     "https://www.tordera.cat/temes/empresa-i-emprenedoria"
+    ],
+    [
+     "Seu de Promoció Econòmica",
+     "https://www.tordera.cat/tordera/equipaments/seu-de-promocio-economica-i-ocupacio"
+    ]
+   ]
+  },
+  {
+   "id": "T05",
+   "town": "T",
+   "kind": "cfa",
+   "title": "Escola municipal d’adults Renaixença",
+   "who": "Persones adultes que volen reprendre aprenentatges o reforçar coneixements bàsics.",
+   "what": "Cursos de llengües, alfabetització, competències digitals i preparació de les proves d’accés a grau mitjà, segons programació.",
+   "how": "Consultar l’oferta i el procediment de matrícula municipal; els tràmits de cursos també es poden gestionar amb AppTràmit o a l’OAC.",
+   "contact": "Classes a la Biblioteca, carrer Joan Maragall, 6. Informació municipal: 937 643 717.",
+   "note": "Confirmar cursos, places i taxes. La preparació d’accés no equival a obtenir el títol d’ESO.",
+   "sources": [
+    [
+     "Escola d’adults Renaixença",
+     "https://www.tordera.cat/tordera/equipaments/escola-dadults-renaixenca"
+    ],
+    [
+     "AppTràmit",
+     "https://www.tordera.cat/serveis-i-tramits/apptramit"
+    ]
+   ]
+  },
+  {
+   "id": "T06",
+   "town": "T",
+   "kind": "fp",
+   "title": "CFGM de Sistemes Microinformàtics i Xarxes",
+   "who": "Persones interessades en una titulació professional d’informàtica que compleixin els requisits d’accés a grau mitjà.",
+   "what": "Formació professional de l’Institut Lluís Companys en sistemes microinformàtics i xarxes. L’oferta està confirmada en la informació del centre de 2026.",
+   "how": "Consultar la secretaria i seguir el calendari oficial de preinscripció i matrícula. Les vacants depenen del moment i del procediment d’admissió.",
+   "contact": "Carrer Joan Maragall, s/n. Tel. 937 650 822. info@inslc.cat.",
+   "note": "La jornada d’abril de 2026 ja s’ha celebrat.",
+   "sources": [
+    [
+     "Oferta de cicles i PFI",
+     "https://agora.xtec.cat/iestordera/general/jornada-de-portes-obertes-de-cicles-formatius-i-pfi/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "T07",
+   "town": "T",
+   "kind": "curs",
+   "title": "Cursos i formacions municipals",
+   "who": "Persones que volen actualitzar competències o cercar formació per a l’ocupació.",
+   "what": "Portal municipal amb propostes formatives, formularis d’inscripció i accés al cercador de cursos del SOC per consultar Tordera i rodalia.",
+   "how": "Revisar cada fitxa i contactar amb el Servei Local d’Ocupació per contrastar dates, requisits i procediment d’inscripció.",
+   "contact": "Servei Local d’Ocupació. Tel. 937 650 414. ocupacio@tordera.cat.",
+   "note": "La pàgina municipal s’ha actualitzat l’octubre de 2026. L’existència d’un formulari no acredita places obertes.",
+   "sources": [
+    [
+     "Cursos i formacions",
+     "https://tordera.cat/serveis-i-tramits/cursos-i-formacions"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "T08",
+   "town": "T",
+   "kind": "mentor",
+   "title": "Aula Mentor Tordera",
+   "who": "Persones que busquen formació flexible en línia per ampliar coneixements professionals o personals.",
+   "what": "Catàleg de cursos a distància amb tutoria i suport de l’administració de l’aula per a la matrícula i l’ús de la plataforma.",
+   "how": "Consultar el catàleg i demanar assessorament a l’Aula Mentor local sobre el curs escollit, matrícula i avaluació final.",
+   "contact": "Servei Local d’Ocupació i Formació, Camí Ral, 174. Tel. 937 650 414.",
+   "note": "Confirmar el cost i la certificació de cada curs; no equival necessàriament a una titulació d’FP.",
+   "sources": [
+    [
+     "Informació Aula Mentor",
+     "https://www.tordera.cat/actualitat/noticies/informacio-aula-mentor"
+    ],
+    [
+     "Catàleg Aula Mentor",
+     "https://aulamentor.es/"
+    ]
+   ]
+  },
+  {
+   "id": "T09",
+   "town": "T",
+   "kind": "cat",
+   "title": "Oficina de Català de Tordera",
+   "who": "Persones que volen aprendre català, millorar-lo o conèixer el seu nivell.",
+   "what": "Informació sobre cursos del CPNL i orientació per determinar el nivell i formalitzar la inscripció. L’oferta combina modalitats presencials i en línia.",
+   "how": "Contactar amb l’oficina abans d’inscriure’s i aportar acreditació de nivell o fer la prova quan correspongui.",
+   "contact": "Antic Hospital de Pobres, carrer de Sant Antoni, 7. Tel. 932 534 746. tordera@cpnl.cat.",
+   "note": "Places, preus i períodes de matrícula depenen del nivell i la convocatòria.",
+   "sources": [
+    [
+     "Oficina de Català",
+     "https://www.cpnl.cat/xarxa/cnlmaresme/directori/254/oc-de-tordera"
+    ],
+    [
+     "Informació dels cursos",
+     "https://www.cpnl.cat/xarxa/cnlmaresme/cursos-de-catala/"
+    ]
+   ]
+  },
+  {
+   "id": "T10",
+   "town": "T",
+   "kind": "jov",
+   "title": "Punt d’Informació Juvenil i Casal de Joves",
+   "who": "Joves; el catàleg municipal del PIJ indica la franja de 12 a 30 anys.",
+   "what": "Informació i assessorament sobre estudis, formació, feina i altres qüestions juvenils. El Casal disposa de sales d’estudi, ordinadors, connexió a Internet i tallers.",
+   "how": "Fer la consulta al Casal i acordar l’atenció necessària amb l’equip de joventut.",
+   "contact": "Carrer de Can Pujades, 9. Tel. 937 645 885. casaldejoves@tordera.cat.",
+   "note": "Consultar la programació i les condicions de cada activitat.",
+   "sources": [
+    [
+     "Casal de Joves",
+     "https://www.tordera.cat/tordera/equipaments/casal-de-joves"
+    ],
+    [
+     "Punt d’Informació Juvenil",
+     "https://tordera.cat/serveis-i-tramits/cataleg-de-serveis/punt-dinformacio-juvenil"
+    ]
+   ]
+  },
+  {
+   "id": "T11",
+   "town": "T",
+   "kind": "pfi",
+   "title": "PFI d’Auxiliar d’Activitats d’Oficina",
+   "who": "Joves de 16 a 21 anys que no han obtingut el títol de l’ESO.",
+   "what": "L’Institut Lluís Companys imparteix el PFI d’Auxiliar d’Activitats d’Oficina i Serveis Administratius Generals, amb formació pràctica, tutoria i aproximació al món laboral.",
+   "how": "Consultar els requisits complets, el calendari oficial de preinscripció i les possibles vacants amb la secretaria del centre.",
+   "contact": "Carrer Joan Maragall, s/n. Tel. 937 650 822. info@inslc.cat.",
+   "note": "La informació del programa no implica que la matrícula estigui oberta.",
+   "sources": [
+    [
+     "PFI de l’Institut Lluís Companys",
+     "https://agora.xtec.cat/iestordera/estudis/pfi/"
+    ]
+   ]
+  },
+  {
+   "id": "T12",
+   "town": "T",
+   "kind": "bib",
+   "title": "Biblioteca de Tordera",
+   "who": "Persones que necessiten un espai d’estudi i recursos per aprendre de manera autònoma.",
+   "what": "Sala d’estudi, suport a l’autoaprenentatge, espai multimèdia, bases de dades i préstec de materials. Pot complementar la preparació acadèmica i la millora de competències.",
+   "how": "Consultar els serveis i horaris actuals. Per al préstec cal el carnet de la Xarxa de Biblioteques Municipals.",
+   "contact": "Carrer Joan Maragall, 6. Tel. 937 642 560. b.tordera@diba.cat.",
+   "note": "Comprovar disponibilitat d’ordinadors i condicions d’ús abans de preparar-hi una activitat.",
+   "sources": [
+    [
+     "Biblioteca de Tordera",
+     "https://bibliotecavirtual.diba.cat/tordera-biblioteca"
+    ]
+   ]
+  },
+  {
+   "id": "T13",
+   "town": "T",
+   "kind": "sil",
+   "title": "ASPRONIS Orientació i inserció laboral",
+   "who": "Persones en situació de vulnerabilitat, incloses persones amb discapacitat o trastorns de salut mental.",
+   "what": "Orientació, competències laborals, recerca i manteniment de la feina i mediació amb empreses mitjançant treball amb suport. La pàgina del servei inclou Tordera entre els punts territorials.",
+   "how": "Contactar amb el Servei d’Inserció Laboral per valorar l’itinerari i concretar el punt i la modalitat d’atenció.",
+   "contact": "Tel. 937 654 620. sil@aspronis.com.",
+   "note": "Confirmar admissió i disponibilitat segons programa; el contacte no garanteix una plaça laboral.",
+   "sources": [
+    [
+     "Orientació i inserció",
+     "https://www.aspronis.com/formacio-i-insercio/orientacio-i-insercio/"
+    ]
+   ]
+  },
+  {
+   "id": "T14",
+   "town": "T",
+   "kind": "oac",
+   "title": "Oficina d’Atenció a la Ciutadania",
+   "who": "Persones que necessiten informació i ajuda per realitzar tràmits municipals.",
+   "what": "Orientació general, registre i tramitació. Pot facilitar la presentació de sol·licituds vinculades a cursos, serveis municipals i convocatòries.",
+   "how": "Demanar cita prèvia per telèfon o pel portal municipal abans de l’atenció presencial. Consultar la documentació i el termini del tràmit.",
+   "contact": "Plaça de l’Església, 2. Tel. 937 643 717. oac@tordera.cat. De dilluns a divendres, de 9 a 14 h.",
+   "note": "Conservar el justificant de presentació. Els requisits depenen de cada procediment.",
+   "sources": [
+    [
+     "Oficina d’Atenció a la Ciutadania",
+     "https://www.tordera.cat/tordera/equipaments/oficina-datencio-a-la-ciutadania-oac"
+    ]
+   ]
+  },
+  {
+   "id": "T15",
+   "town": "T",
+   "kind": "social",
+   "title": "Serveis Socials de Tordera",
+   "who": "Persones i famílies amb necessitats socials, especialment en situació de vulnerabilitat.",
+   "what": "Informació, orientació i acompanyament social, valoració de necessitats i activació de recursos, prestacions i serveis per afavorir l’autonomia i la inclusió.",
+   "how": "Demanar cita a la recepció d’Atenció Social o per telèfon. Explicar la situació perquè l’equip valori el suport adequat.",
+   "contact": "Plaça de la Concòrdia, s/n, antigues Galeries. Tel. 937 642 274.",
+   "note": "Les prestacions i els ajuts depenen de la valoració professional i dels requisits específics.",
+   "sources": [
+    [
+     "Informació municipal de Serveis Socials",
+     "https://seu-e.cat/ca/web/tordera/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions"
+    ]
+   ]
+  },
+  {
+   "id": "T16",
+   "town": "T",
+   "kind": "feina",
+   "title": "Feina Activa",
+   "who": "Persones candidates.",
+   "what": "Ofertes laborals del portal del SOC.",
+   "how": "Cerca per ocupació i municipi; registra el perfil per presentar candidatures. El registre del portal és independent de la demanda d’ocupació.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Portal",
+     "https://feinaactiva.gencat.cat/ca/home"
+    ]
+   ]
+  },
+  {
+   "id": "T17",
+   "town": "T",
+   "kind": "cidoportal",
+   "title": "CIDO Ocupació pública",
+   "who": "Persones interessades en places i borses públiques.",
+   "what": "Cercador de convocatòries de les administracions de Catalunya.",
+   "how": "Filtra per territori i titulació. Consulta les bases i el termini de cada procés.",
+   "contact": "Diputació de Barcelona, en línia.",
+   "sources": [
+    [
+     "Convocatòries",
+     "https://cido.diba.cat/oposicions"
+    ],
+    [
+     "Com participar",
+     "https://www.diba.cat/ca/web/fem-ho-facil/proces-selectiu"
+    ]
+   ]
+  },
+  {
+   "id": "T18",
+   "town": "T",
+   "kind": "socform",
+   "title": "Cercador de formació del SOC",
+   "who": "Persones que volen millorar competències.",
+   "what": "Cursos, especialitats i centres.",
+   "how": "Cerca al municipi i rodalia; confirma dates, places i requisits amb l’entitat. Un centre acreditat pot no tenir inscripció oberta.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cercador SOC",
+     "https://serveiocupacio.gencat.cat/ca/persones/vull-formar-me/cercadors-formacio-especialitats/cercador-integrat"
+    ]
+   ]
+  },
+  {
+   "id": "T19",
+   "town": "T",
+   "kind": "sepe",
+   "title": "SEPE Prestacions per desocupació",
+   "who": "Persones que consulten prestacions o subsidis.",
+   "what": "Informació i tràmits de protecció per atur.",
+   "how": "Consulta requisits i cita al SEPE. La demanda d’ocupació es gestiona al SOC; són tràmits diferenciats.",
+   "contact": "Seu electrònica del SEPE.",
+   "sources": [
+    [
+     "Cita i tràmits",
+     "https://sede.sepe.gob.es/portalSede/es/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa"
+    ]
+   ]
+  },
+  {
+   "id": "T20",
+   "town": "T",
+   "kind": "tria",
+   "title": "Tria Educativa",
+   "who": "Persones que han de triar estudis.",
+   "what": "Informació sobre FP, PFI, itineraris i vies d’accés.",
+   "how": "Compara estudis i centres; confirma oferta i admissió amb secretaria.",
+   "contact": "Generalitat, en línia.",
+   "sources": [
+    [
+     "Formació professional",
+     "https://triaeducativa.gencat.cat/ca/fp/"
+    ]
+   ]
+  },
+  {
+   "id": "T21",
+   "town": "T",
+   "kind": "ioc",
+   "title": "IOC Institut Obert de Catalunya",
+   "who": "Persones que necessiten estudiar a distància.",
+   "what": "Estudis oficials amb activitats presencials segons programa.",
+   "how": "Consulta el calendari vigent de l’IOC i comprova quines proves, pràctiques o sessions són presencials.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "FP i calendari",
+     "https://ioc.xtec.cat/educacio/estudis/cicles-formatius-de-formacio-professional/"
+    ],
+    [
+     "Preinscripció",
+     "https://ioc.xtec.cat/educacio/inici-de-la-preinscripcio-a-fp-amb-orientacions-individuals-disponibles/"
+    ]
+   ],
+   "alert": "Els terminis de preinscripció del novembre de 2026 ja han passat."
+  },
+  {
+   "id": "T22",
+   "town": "T",
+   "kind": "fpca",
+   "title": "Agència FPCAT Acreditació de competències",
+   "who": "Persones amb experiència o formació no reconeguda oficialment.",
+   "what": "Assessorament i avaluació de competències professionals.",
+   "how": "Inscripció tot l’any; revisa requisits i justificants. Acreditar competències no atorga automàticament un títol complet.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Servei",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar"
+    ],
+    [
+     "Requisits",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar/requisits-dadmissio-i-verificacio-documental-del-servei-dacreditacio"
+    ]
+   ]
+  },
+  {
+   "id": "T23",
+   "town": "T",
+   "kind": "continua",
+   "title": "Consorci per a la Formació Contínua",
+   "who": "Principalment persones treballadores en actiu.",
+   "what": "Cursos subvencionats; algunes accions admeten persones aturades.",
+   "how": "Cerca modalitat i territori; inscriu-te amb l’entitat organitzadora i confirma requisits.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cursos del Consorci",
+     "https://conforcat.gencat.cat/ca/Treballadors/cercador-cursos-del-consorci/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "T24",
+   "town": "T",
+   "kind": "fundae",
+   "title": "FUNDAE Formació a través de l’empresa",
+   "who": "Persones assalariades.",
+   "what": "Formació organitzada per l’empresa i gratuïta per al participant.",
+   "how": "Planteja la necessitat a Recursos Humans. L’empresa ha de comprovar les condicions per gestionar bonificacions.",
+   "contact": "Empresa i FUNDAE.",
+   "sources": [
+    [
+     "Iniciatives",
+     "https://www.fundae.es/formacion/iniciativas/iniciativas"
+    ],
+    [
+     "Condicions",
+     "https://www.fundae.es/empresas/home/como-bonificarte/bonificaci%C3%B3n-acciones-programadas"
+    ]
+   ]
+  },
+  {
+   "id": "T25",
+   "town": "T",
+   "kind": "efundae",
+   "title": "eFundae i Digitalízate",
+   "who": "Persones ocupades o en recerca de feina.",
+   "what": "Formació i recursos digitals gratuïts en línia.",
+   "how": "Revisa registre, durada i certificat final. Un certificat d’aprofitament no equival a un títol d’FP.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Recursos FUNDAE",
+     "https://www.fundae.es/trabajadores"
+    ],
+    [
+     "Digitalízate",
+     "https://experienciafundae.es/digitalizate/1"
+    ]
+   ]
+  },
+  {
+   "id": "T26",
+   "town": "T",
+   "kind": "actic",
+   "title": "ACTIC Acreditació digital",
+   "who": "Persones que volen demostrar coneixements digitals.",
+   "what": "Informació d’acreditació, inscripció i centres col·laboradors.",
+   "how": "Consulta temari, requisits, taxes i centres abans d’inscriure’t.",
+   "contact": "Portal oficial ACTIC.",
+   "sources": [
+    [
+     "Informació i accés",
+     "https://actic.gencat.cat/ca/"
+    ]
+   ]
+  },
+  {
+   "id": "I01",
+   "town": "I",
+   "kind": "slo",
+   "title": "Centre Innova Servei Local d’Ocupació",
+   "who": "Persones que cerquen feina o volen reorientar el perfil professional.",
+   "what": "Orientació individual, borsa de treball i recursos per preparar candidatures. El Club de Feina facilita ordinadors, enviament de currículums i materials de suport.",
+   "how": "Sol·licita una entrevista d’acollida i l’alta a la borsa. Per a orientació individual i Club de Feina cal estar-hi inscrit. Consulta quins documents has de portar.",
+   "contact": "C. Torres Quevedo, 16 · 937 671 560 · innova.ocupacio@pinedademar.org.",
+   "sources": [
+    [
+     "Ocupació i orientació",
+     "https://www.pinedademar.cat/serveis/centre-innova/busques-feina"
+    ],
+    [
+     "Club de Feina",
+     "https://www.pinedademar.cat/serveis/centre-innova/busques-feina/club-de-feina"
+    ]
+   ]
+  },
+  {
+   "id": "I02",
+   "town": "I",
+   "kind": "socma",
+   "title": "SOC Oficina de Treball de l’Alt Maresme",
+   "who": "Persones que necessiten gestionar la demanda d’ocupació.",
+   "what": "Inscripció, renovació, orientació i serveis del SOC. És l’oficina que atén Pineda de Mar, Palafolls i Tordera, entre altres municipis.",
+   "how": "Es recomana demanar cita. Consulta el DARDO i la data de renovació. Per al cobrament de prestacions, consulta el SEPE.",
+   "contact": "C. de l’Anoia, s/n, edifici Innova · 930 886 200 · otg_altmaresme.soc@gencat.cat.",
+   "sources": [
+    [
+     "Directori SOC",
+     "https://serveiocupacio.gencat.cat/ca/soc/com-ens-organitzem/oficines-treball/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "I03",
+   "town": "I",
+   "kind": "empresa",
+   "title": "Centre Innova Suport empresarial",
+   "who": "Persones emprenedores i empreses de Pineda.",
+   "what": "Informació per crear un negoci, pla d’empresa, assessorament i formació empresarial. També publica recursos per a la competitivitat.",
+   "how": "Demana una primera atenció i prepara una breu descripció de la idea, els clients i els costos previstos. Confirma les convocatòries si busques ajuts; la informació d’un ajut antic no implica que continuï obert.",
+   "contact": "C. Torres Quevedo, 16 · 937 671 560 · innova.empresa@pinedademar.org.",
+   "sources": [
+    [
+     "Emprenedoria",
+     "https://www.pinedademar.cat/serveis/centre-innova/ets-o-vols-ser-empresari"
+    ],
+    [
+     "Centre Innova",
+     "https://www.pinedademar.cat/serveis/centre-innova"
+    ]
+   ]
+  },
+  {
+   "id": "I04",
+   "town": "I",
+   "kind": "curs",
+   "title": "Centre Innova Formació per a l’ocupació",
+   "who": "Principalment persones en situació d’atur majors de 16 anys; també persones que volen millorar la feina.",
+   "what": "Formació ocupacional, tallers de recerca de feina i accions a mida per a empreses. La pàgina municipal indica que aquestes accions són totalment subvencionades.",
+   "how": "Demana el calendari actual i la fitxa d’inscripció. Confirma requisits, places, dates, modalitat i document final de cada acció.",
+   "contact": "C. Torres Quevedo, 16 · 937 671 560 · innova@pinedademar.org.",
+   "sources": [
+    [
+     "Formació i tallers",
+     "https://www.pinedademar.cat/serveis/centre-innova/vols-formar-te"
+    ]
+   ]
+  },
+  {
+   "id": "I05",
+   "town": "I",
+   "kind": "cfa",
+   "title": "CFA Natura Escola d’Adults",
+   "who": "Persones adultes que volen iniciar o reprendre estudis.",
+   "what": "GESO, formació instrumental, llengües i preparació d’accés a cicles i universitat. També orientació per definir l’itinerari formatiu.",
+   "how": "Demana una valoració a secretaria segons edat, estudis previs i objectius. La portada publica oferta 2026-2027; les vacants anunciades el setembre s’han de tornar a confirmar.",
+   "contact": "Pl. d’Orient, 9 · 937 671 560 ext. 6164-6165 · 607 544 570 · a8057047@xtec.cat.",
+   "sources": [
+    [
+     "Oferta del centre",
+     "https://agora.xtec.cat/cfanatura/"
+    ],
+    [
+     "Contacte",
+     "https://agora.xtec.cat/cfanatura/contacte/"
+    ]
+   ],
+   "alert": "Oferta datada al recull. Cal confirmar convocatòria i places."
+  },
+  {
+   "id": "I06",
+   "town": "I",
+   "kind": "fp",
+   "title": "Institut Joan Coromines Formació professional",
+   "who": "Persones interessades en FP presencial a Pineda.",
+   "what": "Grau mitjà de guia en el medi natural, electricitat, dependència i cures auxiliars d’infermeria; grau superior en àmbits socioesportiu, industrial, educació infantil i integració social. També disposa de PFI-PTT i IFE.",
+   "how": "Consulta la via d’accés, l’oferta concreta i les vacants amb secretaria. L’admissió a PFI o IFE té condicions pròpies.",
+   "contact": "C. Extremadura, 27 · 937 624 709 · a8047832@xtec.cat.",
+   "sources": [
+    [
+     "Institut i admissió",
+     "https://agora.xtec.cat/insjoancoromines/"
+    ],
+    [
+     "Cicles de grau mitjà",
+     "https://agora.xtec.cat/insjoancoromines/estudis/cicles-formatius-de-grau-mitja/"
+    ]
+   ]
+  },
+  {
+   "id": "I07",
+   "town": "I",
+   "kind": "cat",
+   "title": "Oficina de Català de Pineda de Mar",
+   "who": "Persones que volen aprendre català o acreditar-ne el nivell.",
+   "what": "Cursos de català i informació del CNL del Maresme sobre aprenentatge i pràctica de la llengua.",
+   "how": "Consulta la propera inscripció, el nivell que et correspon i el cost o la gratuïtat del curs concret. Si tens un certificat anterior, porta’l per orientar l’accés.",
+   "contact": "Pl. d’Orient, 9, segons el directori CPNL · 937 671 560 · pinedademar@cpnl.cat.",
+   "sources": [
+    [
+     "Oficina CPNL",
+     "https://www.cpnl.cat/xarxa/cnlmaresme/directori/251/oc-de-pineda-de-mar"
+    ],
+    [
+     "Cursos Maresme",
+     "https://www.cpnl.cat/xarxa/cnlmaresme/cursos-de-catala/"
+    ]
+   ]
+  },
+  {
+   "id": "I08",
+   "town": "I",
+   "kind": "idioma",
+   "title": "EOI de Calella Recurs proper",
+   "who": "Persones de Pineda disposades a desplaçar-se per estudiar idiomes.",
+   "what": "Ensenyament públic i certificació d’alemany, anglès i rus, segons l’oferta i el nivell disponibles.",
+   "how": "Contacta amb secretaria per conèixer la matrícula, els requisits d’edat, les proves de nivell i les taxes. Confirma horaris i vacants abans de planificar el desplaçament.",
+   "contact": "C. Sant Pere, 152, planta 1, Calella · 937 695 716 · eoicalella@xtec.cat.",
+   "sources": [
+    [
+     "Secretaria EOI",
+     "https://agora-eoi.xtec.cat/eoicalella/secretaria/"
+    ],
+    [
+     "Directori municipal",
+     "https://www.calella.cat/ciutat/guia-del-municipi/equipaments/escola-oficial-didiomes-de-calella.html"
+    ]
+   ]
+  },
+  {
+   "id": "I09",
+   "town": "I",
+   "kind": "jov",
+   "title": "Can Jalpí Servei de Joventut",
+   "who": "Joves que necessiten informació, orientació i recursos per avançar en el seu itinerari.",
+   "what": "Porta d’entrada municipal per a consultes formatives i laborals, participació i altres qüestions juvenils.",
+   "how": "Contacta amb l’equip per explicar què necessites i concertar atenció. Si busques orientació laboral especialitzada, demana coordinació amb el Centre Innova.",
+   "contact": "Masia Can Jalpí, N-II km 671 · 937 671 560 · 660 527 750 · joventut@pinedademar.org.",
+   "sources": [
+    [
+     "Servei de Joventut",
+     "https://www.pinedademar.cat/serveis/joventut"
+    ]
+   ]
+  },
+  {
+   "id": "I10",
+   "town": "I",
+   "kind": "marpi",
+   "title": "Fundació Marpí Inserció i treball amb suport",
+   "who": "Persones amb discapacitat intel·lectual que necessiten suport per a la inclusió social i laboral.",
+   "what": "Centre Especial de Treball Taller Horitzó i suport a l’activitat professional. La fundació també publica altres dispositius d’inserció.",
+   "how": "Contacta amb la fundació perquè valori l’itinerari i les condicions d’accés. No equival a una oferta de feina oberta ni a l’assignació automàtica d’una plaça.",
+   "contact": "Camí de la Mora, s/n · 937 670 756 · horitzo@fundaciomarpi.org.",
+   "sources": [
+    [
+     "Fundació Marpí",
+     "https://fundaciomarpi.org/"
+    ],
+    [
+     "Centre Especial de Treball",
+     "https://fundaciomarpi.org/ca/centre-especial-de/centre-especial-de"
+    ]
+   ]
+  },
+  {
+   "id": "I11",
+   "town": "I",
+   "kind": "bib",
+   "title": "Biblioteca M Serra i Moret",
+   "who": "Persones que necessiten un espai d’estudi i recursos d’autoaprenentatge.",
+   "what": "Fons bibliogràfic, informació i serveis de la xarxa de biblioteques per reforçar l’estudi i la recerca d’informació.",
+   "how": "Consulta horaris, carnet, disponibilitat d’ordinadors i condicions de reserva per a la gestió que necessites.",
+   "contact": "C. del Progrés, 22 · 937 623 796 · b.pineda.msm@diba.cat.",
+   "sources": [
+    [
+     "Biblioteca i serveis",
+     "https://bibliotecavirtual.diba.cat/ca/pineda-de-mar-biblioteca-m-serra-i-moret"
+    ]
+   ]
+  },
+  {
+   "id": "I12",
+   "town": "I",
+   "kind": "oac",
+   "title": "Oficina d’Atenció Ciutadana",
+   "who": "Ciutadania que necessita informació o tràmits municipals.",
+   "what": "Informació de serveis, registre de documents i gestions relacionades amb les competències de l’Ajuntament.",
+   "how": "Consulta el tràmit i demana cita al web municipal. Comprova documentació i identificació electrònica abans de presentar la sol·licitud.",
+   "contact": "Pl. Catalunya, 1 · 937 671 560 · ajuntament@pinedademar.cat.",
+   "sources": [
+    [
+     "OAC i cita",
+     "https://www.pinedademar.cat/ajuntament/atencio-ciutadana"
+    ]
+   ]
+  },
+  {
+   "id": "I13",
+   "town": "I",
+   "kind": "social",
+   "title": "Serveis Socials de Pineda de Mar",
+   "who": "Veïns i veïnes amb necessitats socials o dificultats que condicionen l’accés a formació i feina.",
+   "what": "Atenció social bàsica, informació i valoració de recursos i suports segons la situació personal o familiar.",
+   "how": "Demana cita i explica les necessitats perquè l’equip valori el suport i el circuit adequats. Consulta el punt d’atenció que et correspon.",
+   "contact": "C. Major, 44 · 937 671 560 · benestarsocial@pinedademar.org.",
+   "sources": [
+    [
+     "Serveis Socials i cita",
+     "https://www.pinedademar.cat/serveis/serveis-socials"
+    ]
+   ]
+  },
+  {
+   "id": "I14",
+   "town": "I",
+   "kind": "feina",
+   "title": "Feina Activa",
+   "who": "Persones candidates.",
+   "what": "Ofertes laborals del portal del SOC.",
+   "how": "Cerca per ocupació i municipi; registra el perfil per presentar candidatures. El registre del portal és independent de la demanda d’ocupació.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Portal",
+     "https://feinaactiva.gencat.cat/ca/home"
+    ]
+   ]
+  },
+  {
+   "id": "I15",
+   "town": "I",
+   "kind": "cidoportal",
+   "title": "CIDO Ocupació pública",
+   "who": "Persones interessades en places i borses públiques.",
+   "what": "Cercador de convocatòries de les administracions de Catalunya.",
+   "how": "Filtra per territori i titulació. Consulta les bases i el termini de cada procés.",
+   "contact": "Diputació de Barcelona, en línia.",
+   "sources": [
+    [
+     "Convocatòries",
+     "https://cido.diba.cat/oposicions"
+    ],
+    [
+     "Com participar",
+     "https://www.diba.cat/ca/web/fem-ho-facil/proces-selectiu"
+    ]
+   ]
+  },
+  {
+   "id": "I16",
+   "town": "I",
+   "kind": "socform",
+   "title": "Cercador de formació del SOC",
+   "who": "Persones que volen millorar competències.",
+   "what": "Cursos, especialitats i centres.",
+   "how": "Cerca al municipi i rodalia; confirma dates, places i requisits amb l’entitat. Un centre acreditat pot no tenir inscripció oberta.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cercador SOC",
+     "https://serveiocupacio.gencat.cat/ca/persones/vull-formar-me/cercadors-formacio-especialitats/cercador-integrat"
+    ]
+   ]
+  },
+  {
+   "id": "I17",
+   "town": "I",
+   "kind": "sepe",
+   "title": "SEPE Prestacions per desocupació",
+   "who": "Persones que consulten prestacions o subsidis.",
+   "what": "Informació i tràmits de protecció per atur.",
+   "how": "Consulta requisits i cita al SEPE. La demanda d’ocupació es gestiona al SOC; són tràmits diferenciats.",
+   "contact": "Seu electrònica del SEPE.",
+   "sources": [
+    [
+     "Cita i tràmits",
+     "https://sede.sepe.gob.es/portalSede/es/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa"
+    ]
+   ]
+  },
+  {
+   "id": "I18",
+   "town": "I",
+   "kind": "tria",
+   "title": "Tria Educativa",
+   "who": "Persones que han de triar estudis.",
+   "what": "Informació sobre FP, PFI, itineraris i vies d’accés.",
+   "how": "Compara estudis i centres; confirma oferta i admissió amb secretaria.",
+   "contact": "Generalitat, en línia.",
+   "sources": [
+    [
+     "Formació professional",
+     "https://triaeducativa.gencat.cat/ca/fp/"
+    ]
+   ]
+  },
+  {
+   "id": "I19",
+   "town": "I",
+   "kind": "ioc",
+   "title": "IOC Institut Obert de Catalunya",
+   "who": "Persones que necessiten estudiar a distància.",
+   "what": "Estudis oficials amb activitats presencials segons programa.",
+   "how": "Consulta el calendari vigent de l’IOC i comprova quines proves, pràctiques o sessions són presencials.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "FP i calendari",
+     "https://ioc.xtec.cat/educacio/estudis/cicles-formatius-de-formacio-professional/"
+    ],
+    [
+     "Preinscripció",
+     "https://ioc.xtec.cat/educacio/inici-de-la-preinscripcio-a-fp-amb-orientacions-individuals-disponibles/"
+    ]
+   ],
+   "alert": "Els terminis de preinscripció del novembre de 2026 ja han passat."
+  },
+  {
+   "id": "I20",
+   "town": "I",
+   "kind": "fpca",
+   "title": "Agència FPCAT Acreditació de competències",
+   "who": "Persones amb experiència o formació no reconeguda oficialment.",
+   "what": "Assessorament i avaluació de competències professionals.",
+   "how": "Inscripció tot l’any; revisa requisits i justificants. Acreditar competències no atorga automàticament un títol complet.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Servei",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar"
+    ],
+    [
+     "Requisits",
+     "https://fp.gencat.cat/ca/acreditacio/em-vull-acreditar/requisits-dadmissio-i-verificacio-documental-del-servei-dacreditacio"
+    ]
+   ]
+  },
+  {
+   "id": "I21",
+   "town": "I",
+   "kind": "continua",
+   "title": "Consorci per a la Formació Contínua",
+   "who": "Principalment persones treballadores en actiu.",
+   "what": "Cursos subvencionats; algunes accions admeten persones aturades.",
+   "how": "Cerca modalitat i territori; inscriu-te amb l’entitat organitzadora i confirma requisits.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Cursos del Consorci",
+     "https://conforcat.gencat.cat/ca/Treballadors/cercador-cursos-del-consorci/index.html"
+    ]
+   ]
+  },
+  {
+   "id": "I22",
+   "town": "I",
+   "kind": "fundae",
+   "title": "FUNDAE Formació a través de l’empresa",
+   "who": "Persones assalariades.",
+   "what": "Formació organitzada per l’empresa i gratuïta per al participant.",
+   "how": "Planteja la necessitat a Recursos Humans. L’empresa ha de comprovar les condicions per gestionar bonificacions.",
+   "contact": "Empresa i FUNDAE.",
+   "sources": [
+    [
+     "Iniciatives",
+     "https://www.fundae.es/formacion/iniciativas/iniciativas"
+    ],
+    [
+     "Condicions",
+     "https://www.fundae.es/empresas/home/como-bonificarte/bonificaci%C3%B3n-acciones-programadas"
+    ]
+   ]
+  },
+  {
+   "id": "I23",
+   "town": "I",
+   "kind": "efundae",
+   "title": "eFundae i Digitalízate",
+   "who": "Persones ocupades o en recerca de feina.",
+   "what": "Formació i recursos digitals gratuïts en línia.",
+   "how": "Revisa registre, durada i certificat final. Un certificat d’aprofitament no equival a un títol d’FP.",
+   "contact": "En línia.",
+   "sources": [
+    [
+     "Recursos FUNDAE",
+     "https://www.fundae.es/trabajadores"
+    ],
+    [
+     "Digitalízate",
+     "https://experienciafundae.es/digitalizate/1"
+    ]
+   ]
+  },
+  {
+   "id": "I24",
+   "town": "I",
+   "kind": "actic",
+   "title": "ACTIC Acreditació digital",
+   "who": "Persones que volen demostrar coneixements digitals.",
+   "what": "Informació d’acreditació, inscripció i centres col·laboradors.",
+   "how": "Consulta temari, requisits, taxes i centres abans d’inscriure’t.",
+   "contact": "Portal oficial ACTIC.",
+   "sources": [
+    [
+     "Informació i accés",
+     "https://actic.gencat.cat/ca/"
+    ]
+   ]
+  }
+ ],
+ "checks": {
+  "B": [
+   "blanes.cat",
+   "https://blanes.cat/docweb/social.serveisocials"
+  ],
+  "L": [
+   "lloret.cat",
+   "https://www.lloret.cat/ca/seccions/benestar-i-familia2/serveis-basics/titol1"
+  ],
+  "P": [
+   "palafolls.cat",
+   "https://www.palafolls.cat/serveis/serveis-socials"
+  ],
+  "T": [
+   "tordera.cat",
+   "https://www.tordera.cat/-regidoria-datencio-social"
+  ],
+  "I": [
+   "pinedademar.cat",
+   "https://www.pinedademar.cat/serveis/serveis-socials"
+  ]
+ }
+}

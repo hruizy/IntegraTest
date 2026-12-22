@@ -1,6 +1,6 @@
 # Fonts d’IntegraTest
 
-> Document de la versió 2.0.0, conservat per la traçabilitat de les fonts. Les rutes `web/` i les ordres `node …` es refereixen a aquella versió, que no és en aquest repositori. El recull de 130 fitxes tampoc no hi és.
+> Document de la versió 2.0.0, conservat per la traçabilitat de les fonts. Les rutes `web/` i les ordres `node …` es refereixen a aquella versió, que no és en aquest repositori.
 
 ## Recursos per a la derivació social · 18/12/2026
 
@@ -11,7 +11,7 @@ El directori és independent del banc de preguntes i del pla d’estudis.
 - **Exemples de fonts**. [El Kaliu de Lloret](https://www.lloret.cat/ca/seccions/benestar-i-familia2/serveis-especialitzats-datencio-social/centre-de-dia-201cel-kaliu201d), [transport adaptat de la Selva](https://benestar.selva.cat/TA.php), [transport adaptat del Maresme](https://www.ccmaresme.cat/el-servei-de-transport-adaptat/), [inserció laboral de MIFAS](https://www.mifas.cat/ca/integracio-laboral/), [orientació d’ASPRONIS](https://www.aspronis.com/formacio-i-insercio/orientacio-i-insercio/) i [assessorament d’AMIC](https://www.associacioamic.cat/estrangeria/).
 - **Abast del contrast**. S’han comparat amb els webs municipals els telèfons principals de Serveis Socials dels cinc municipis. Hi ha avisos quan s’han detectat adreces discordants, convocatòries antigues, terminis vençuts o afectacions temporals. El recull conserva la seva data inicial. La revisió és documental, sense trucades, verificació de places ni comprovació exhaustiva de tots els enllaços del recull. Confirma la vigència abans de derivar.
 - **Classificació**. [resources.ts](src/domain/resources.ts) conté agrupacions, sinònims i criteris d’orientació. Un recurs pot tenir més d’una guia i atendre més d’un col·lectiu. El municipi identifica la guia o l’àrea de referència, que pot remetre a un altre terme municipal. La classificació i els itineraris no són un dictamen d’accés. El catàleg és una instantània parcial, sense actualització automàtica.
-- **Manteniment**. recull.js conté les dades extretes i l’empremta SHA-256 de l’original. Al projecte de treball, recull.py requereix python-docx i el DOCX original. Les posicions estan adaptades a aquesta edició. Si es canvia l’original, revisa també els codis, les categories, els terminis i els itineraris. Després actualitza la memòria cau de la PWA i regenera la versió portàtil amb `node portable.cjs` des de la carpeta de l’aplicació.
+- **Manteniment**. [recull.json](src/content/recull.json) conté les dades extretes i l’empremta SHA-256 de l’original. Al projecte de treball, recull.py requereix python-docx i el DOCX original. Les posicions estan adaptades a aquesta edició. Si es canvia l’original, revisa també els codis, les categories, els terminis i els itineraris. Després actualitza la memòria cau de la PWA i regenera la versió portàtil amb `node portable.cjs` des de la carpeta de l’aplicació.
 - **Drets**. El DOCX original no forma part del paquet. El directori inclou text del recull facilitat per l’usuari. No s’hi ha identificat una llicència oberta de redistribució. Les llicències dels manuals de l’IOC no s’estenen al directori. Abans d’una publicació externa comprova els permisos del recull i les condicions de les fonts.
 
 ## Ampliació territorial i pràctica · Versió 2.0.0

@@ -109,9 +109,8 @@ const zipAsync = (files: Zippable) =>
 export async function createBackup(pid: string) {
   const profile = await db.profiles.get(pid)
   check(profile, 'No s’ha trobat el perfil.')
-  const { classAccount: _account, ...safe } = profile
   const tables: Record<string, unknown[]> = {}
-  for (const t of TABLES) if (t !== 'files' && t !== 'queue') tables[t] = await rows(t, pid)
+  for (const t of TABLES) if (t !== 'files') tables[t] = await rows(t, pid)
   const files: Zippable = {}
   const hashes: Record<string, string> = {}
   for (const f of await rows('files', pid)) {
@@ -119,7 +118,7 @@ export async function createBackup(pid: string) {
     hashes[f.id] = await sha256(bytes)
     files[`files/${f.id}`] = [bytes, { level: 0 }]
   }
-  const data = JSON.stringify({ profile: safe, tables })
+  const data = JSON.stringify({ profile, tables })
   files['data.json'] = strToU8(data)
   files['manifest.json'] = strToU8(JSON.stringify({ format: 'IntegraTest/2', type: 'backup', created: new Date().toISOString(), sha256: await sha256(data), files: hashes }))
   const blob = new Blob([await zipAsync(files)], { type: 'application/zip' })

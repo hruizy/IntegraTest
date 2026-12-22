@@ -2,7 +2,7 @@ import { Link, useParams } from '@tanstack/react-router'
 import { type Editor, EditorContent, useEditor, useEditorState } from '@tiptap/react'
 import {
   AlignCenter, AlignJustify, AlignLeft, AlignRight, ArrowLeft, Bold, BookPlus, ChevronDown, Columns3, EllipsisVertical, FileDown, FileText, Image as ImageIcon, Italic, Link2, List, ListOrdered, type LucideIcon,
-  Printer, Redo2, Replace, Rows3, Search, Shapes, Share2, SpellCheck, Strikethrough, Table as TableIcon, Trash2, Underline, Undo2, X,
+  Printer, Redo2, Replace, Rows3, Search, Shapes, SpellCheck, Strikethrough, Table as TableIcon, Trash2, Underline, Undo2, X,
 } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -22,7 +22,6 @@ import { cleanHtml, extensions, type Mark, spellKey, textBlocks } from './extens
 import { readPicture } from './images'
 import { drawingPng } from './paint'
 import { checkSpelling } from './spelling-client'
-import { remoteReady } from '../classroom/remote'
 import { copyToLibrary } from './store'
 
 export default function NotePage() {
@@ -74,7 +73,7 @@ function NoteEditor({ initial }: { initial: Note }) {
     change({ title: live.current.title, html: toHtml(editor) })
   }
   const word = async () => { const { writeWord } = await import('./word-write'); return writeWord(editor.getJSON()) }
-  const publish = (share: boolean) => attempt(async () => { await flush(); await copyToLibrary(study, live.current.title, await word(), 'docx', share); go('/estudi/importa') })
+  const publish = () => attempt(async () => { await flush(); await copyToLibrary(study, live.current.title, await word(), 'docx'); go('/estudi/importa') })
   const addLink = () => attempt(async () => {
     const current = editor.getAttributes('link').href as string | undefined
     const url = await askText({ title: t('Enllaç'), input: { label: t('Adreça web o correu (mailto:)'), value: current || 'https://' } })
@@ -95,8 +94,7 @@ function NoteEditor({ initial }: { initial: Note }) {
           { label: t('Imprimeix o desa en PDF'), icon: Printer, onSelect: () => { setTimeout(() => window.print(), 100) } },
           { label: t('Cerca i substitueix'), icon: Search, onSelect: () => setFinding(true) },
           { label: proof ? t('Atura la revisió ortogràfica') : t('Revisa l’ortografia'), icon: SpellCheck, onSelect: () => setProof(!proof) },
-          { label: t('Copia al temari'), icon: BookPlus, onSelect: () => void publish(false) },
-          remoteReady && { label: t('Comparteix amb la classe'), icon: Share2, onSelect: () => void publish(true) },
+          { label: t('Copia al temari'), icon: BookPlus, onSelect: () => void publish() },
         ]} />
       </div>
       <Toolbar editor={editor} onPicture={() => picture.current?.click()} onDrawing={() => setDialog('drawing')} onLink={addLink} />

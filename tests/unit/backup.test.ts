@@ -84,7 +84,7 @@ describe.skipIf(!legacyAvailable)('migració i còpies', () => {
     const p = await readPackage(new File([blob], 'copia.zip'))
     if (p.type !== 'backup') throw Error('tipus')
     const b = await writeSnapshot(p.snapshot)
-    for (const t of TABLES.filter((x) => x !== 'files' && x !== 'queue')) expect(await rows(t, b), t).toEqual(await rows(t, a))
+    for (const t of TABLES.filter((x) => x !== 'files')) expect(await rows(t, b), t).toEqual(await rows(t, a))
     expect(await (await rows('files', b))[0].blob.text()).toBe('%PDF contingut de prova')
   })
 

@@ -13,7 +13,6 @@ export interface Settings {
   caliQuiet?: boolean
   caliStill?: boolean
 }
-export interface ClassAccount { id: string; name: string; role: 'admin' | 'member'; origin: string }
 export interface Profile {
   id: string
   name: string
@@ -22,7 +21,6 @@ export interface Profile {
   dictionary: string[]
   /** Nom local i curs de cada mòdul. */
   moduleMeta: Record<string, { alias: string; year: string }>
-  classAccount?: ClassAccount
   lastBackup?: number
 }
 export interface CardProgress extends Repeat { id: string }
@@ -46,18 +44,6 @@ export interface Shape {
 export interface Drawing { id: string; title: string; objects: Shape[]; updated: number }
 export interface Favorite { id: string; folder: string }
 export interface ServiceMeta { id: string; verified?: number; issue?: string }
-export interface UploadJob {
-  id: string
-  /** Material que s’actualitza, buit si és nou. */
-  target: string
-  revision: number
-  doc: string
-  owner: string
-  title: string
-  topic: string
-  code: string
-  error?: string
-}
 export interface StoredFile { id: string; blob: Blob }
 export type Row<T> = T & { pid: string }
 
@@ -81,12 +67,11 @@ export interface ProfileTables {
   favorites: Favorite
   serviceMeta: ServiceMeta
   modules: Module & { id: string }
-  queue: UploadJob
 }
 export type TableName = keyof ProfileTables
 export const TABLES: TableName[] = [
   'docs', 'files', 'questions', 'plans', 'sessions', 'repeats', 'cards', 'flags', 'conflicts', 'agenda', 'attempts', 'essays',
-  'notes', 'drawings', 'services', 'favorites', 'serviceMeta', 'modules', 'queue',
+  'notes', 'drawings', 'services', 'favorites', 'serviceMeta', 'modules',
 ]
 
 type Tables = { [K in TableName]: Table<Row<ProfileTables[K]>, [string, string]> }
@@ -96,7 +81,9 @@ class Database extends Dexie {
   constructor() {
     super('integratest3')
     const keyed = Object.fromEntries(TABLES.map((t) => [t, t === 'sessions' ? '[pid+id], pid, [pid+end]' : '[pid+id], pid']))
-    this.version(1).stores({ profiles: 'id', ...keyed })
+    // La versió 1 tenia una cua de pujades per al grup en línia, que es va descartar.
+    this.version(1).stores({ profiles: 'id', ...keyed, queue: '[pid+id], pid' })
+    this.version(2).stores({ queue: null })
   }
 }
 export const db = new Database() as Database & Tables

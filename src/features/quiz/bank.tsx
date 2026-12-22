@@ -1,4 +1,4 @@
-import { EllipsisVertical, FileInput, Flag, OctagonAlert, Search, Trash2, Users } from 'lucide-react'
+import { EllipsisVertical, FileInput, Flag, OctagonAlert, Search, Trash2 } from 'lucide-react'
 import { useDeferredValue, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { attempt } from '@/app/lib'
@@ -9,8 +9,6 @@ import { askText } from '@/components/ui/dialog'
 import { Menu } from '@/components/ui/menu'
 import { norm } from '@/domain/text'
 import type { Question, QuestionState } from '@/domain/types'
-import { setProposal } from '../classroom/proposal'
-import { remoteReady } from '../classroom/remote'
 import { holdQuestion, toggleFlag } from './actions'
 import { Explain } from './explain'
 import { ImportDialog, QuestionEditor } from './question-tools'
@@ -59,11 +57,6 @@ export default function Bank() {
                   const reason = await askText({ title: t('Quin dubte tens?'), body: t('La pregunta quedarà suspesa al banc i fora de la puntuació.'), input: { label: t('Motiu'), value: t('Possible ambigüitat') } })
                   if (reason) await holdQuestion(study, q.id, 'hold', reason)
                 }) },
-                remoteReady && study.isActive(q) && { label: t('Proposa-la al grup'), icon: Users, onSelect: () => {
-                  const { ask, topic, quote, goal, version, level, opts, key } = q
-                  setProposal({ kind: 'question', content: { ask, topic, quote, goal, code: q.code, version, level, opts, key, source: study.doc(q.doc)?.hash || '', section: study.part(q.part)?.title || '' } })
-                  go('/estudi/classe', { proposta: '1' })
-                } },
                 q.state !== 'retired' && { label: t('Descarta'), icon: Trash2, danger: true, onSelect: () => void attempt(() => holdQuestion(study, q.id, 'retired', 'Descartada')) },
               ]} />
             </div>

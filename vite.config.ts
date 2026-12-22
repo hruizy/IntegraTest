@@ -2,13 +2,12 @@ import fs from 'node:fs'
 import path from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import { defineConfig, loadEnv, type Plugin } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 
 /** Política de seguretat de contingut. Es defineix a l’HTML perquè GitHub Pages no permet capçaleres pròpies. */
-function security(portable: boolean, supabase: string): Plugin {
-  const remote = supabase ? ` ${new URL(supabase).origin}` : ''
+function security(portable: boolean): Plugin {
   const policy = [
     "default-src 'none'",
     portable ? "script-src 'unsafe-inline' blob:" : "script-src 'self' blob:",
@@ -17,7 +16,7 @@ function security(portable: boolean, supabase: string): Plugin {
     "font-src 'self' data:",
     "worker-src 'self' blob:",
     "manifest-src 'self'",
-    `connect-src 'self' data: blob:${remote}`,
+    "connect-src 'self' data: blob:",
     "base-uri 'none'",
     "form-action 'none'",
   ].join('; ')
@@ -42,7 +41,6 @@ function security(portable: boolean, supabase: string): Plugin {
 
 export default defineConfig(({ mode }) => {
   const portable = mode === 'portable'
-  const env = loadEnv(mode, process.cwd(), '')
   return {
     base: './',
     publicDir: portable ? false : 'public',
@@ -52,8 +50,6 @@ export default defineConfig(({ mode }) => {
     },
     resolve: {
       alias: [
-        // INCLUDE_RECULL=0 exclou les 130 fitxes del recull, pendents de permís de redistribució.
-        ...(env.INCLUDE_RECULL === '0' ? [{ find: /^.*\/content\/recull\.json$/, replacement: path.resolve('src/content/recull.empty.json') }] : []),
         ...(portable ? [{ find: 'virtual:pwa-register', replacement: path.resolve('src/app/pwa-stub.ts') }] : []),
         { find: '@', replacement: path.resolve('src') },
       ],
@@ -67,7 +63,7 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       tailwindcss(),
-      security(portable, env.VITE_GRUP_EN_LINIA === '1' ? env.VITE_SUPABASE_URL || '' : ''),
+      security(portable),
       portable
         ? viteSingleFile()
         : VitePWA({

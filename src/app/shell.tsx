@@ -10,7 +10,7 @@ import { setTheme, useTheme } from './theme'
 
 const CommandPalette = lazy(() => import('@/features/search/palette'))
 
-export const useOnline = () =>
+const useOnline = () =>
   useSyncExternalStore((l) => {
     addEventListener('online', l)
     addEventListener('offline', l)

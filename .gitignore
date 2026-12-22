@@ -1,7 +1,3 @@
-# Recull de recursos (130 fichas): sin permiso de redistribución confirmado.
-# No lo subas mientras el repositorio sea público.
-/src/content/recull.json
-
 node_modules
 dist*
 .shots
@@ -9,10 +5,6 @@ test-results
 playwright-report
 .env
 .env.*
-!.env.example
-supabase/.temp
-supabase/.branches
-supabase/functions/.env
 .claude/
 Thumbs.db
 .DS_Store

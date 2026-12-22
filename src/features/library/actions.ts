@@ -6,8 +6,6 @@ import type { StudyContext } from '@/app/study'
 export interface Draft {
   doc: Pick<Doc, 'title' | 'code' | 'unit' | 'tags' | 'author' | 'version' | 'url' | 'license' | 'old' | 'filename' | 'hash' | 'extracted' | 'warnings'> & { parts: Part[] }
   blob: Blob | null
-  /** Torna al grup per publicar la còpia desada. */
-  share?: boolean
 }
 let draft: Draft | null = null
 export const setDraft = (d: Draft | null) => { draft = d }

@@ -14,10 +14,9 @@ export function collect() {
   for (const file of walk('src')) {
     const code = fs.readFileSync(file, 'utf8').replace(/^\s*\/\/.*$/gm, '').replace(/^import .*$/gm, '')
     const name = file.replaceAll('\\', '/')
-    for (const m of code.matchAll(new RegExp(`\\b(?:t|UserError|AccessError)\\(${LIT}`, 'g'))) add(m[1], name)
+    for (const m of code.matchAll(new RegExp(`\\b(?:t|UserError)\\(${LIT}`, 'g'))) add(m[1], name)
     for (const m of code.matchAll(new RegExp(LIT, 'g'))) if (/^[A-ZÀ-Ý«][^=;<>]*$/.test(m[1]) && /[a-zà-ÿ]/.test(m[1])) add(m[1], name)
   }
-  for (const file of walk('supabase/functions')) for (const m of fs.readFileSync(file, 'utf8').matchAll(new RegExp(`(?:need|Refusal|error:)[^\\n]*?${LIT}(?=\\)| \\})`, 'g'))) if (/^[A-ZÀ-Ý]/.test(m[1])) add(m[1], file.replaceAll('\\', '/'))
   return found
 }
 if (process.argv[1]?.endsWith('strings.mjs')) {

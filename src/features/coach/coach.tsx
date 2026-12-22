@@ -1,4 +1,4 @@
-import { Brain, CalendarPlus, EllipsisVertical, GalleryVerticalEnd, PenLine, Sparkles, TimerReset, Trash2, Users } from 'lucide-react'
+import { Brain, CalendarPlus, EllipsisVertical, GalleryVerticalEnd, PenLine, Sparkles, TimerReset, Trash2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
@@ -12,8 +12,6 @@ import { type CardProgress, put, remove } from '@/data/db'
 import { defaultPlan, eligible, partStats } from '@/domain/quiz'
 import { check, isoDate, shuffle, uid } from '@/domain/text'
 import { LEVELS, type Plan, type PlanLevel } from '@/domain/types'
-import { setProposal } from '../classroom/proposal'
-import { remoteReady } from '../classroom/remote'
 import { reviewPlan, useStart } from '../quiz/actions'
 import { levelLabel } from '../quiz/explain'
 import { setPlan } from '../quiz/plan-store'
@@ -162,7 +160,6 @@ function Agenda() {
       <span className="min-w-0 flex-1"><strong className="block">{a.title}</strong><span className="text-sm text-soft">{a.plan ? t('Test preparat') : a.code ? study.moduleName(a.code) : t('Data personal')}{a.shared && ` · ${t('Classe')}`}</span></span>
       {a.plan ? <Button size="sm" variant="tint" onClick={() => { setPlan(a.plan as Plan); go('/estudi/test') }}>{t('Obre')}</Button> : (
         <Menu trigger={<Button size="icon" variant="ghost" aria-label={t('Opcions de «{{title}}»', { title: a.title })}><EllipsisVertical /></Button>} items={[
-          remoteReady && !a.shared && { label: t('Proposa-la al grup'), icon: Users, onSelect: () => { setProposal({ kind: 'date', content: { title: a.title, date: a.date, code: a.code } }); go('/estudi/classe', { proposta: '1' }) } },
           { label: t('Treu de l’agenda'), icon: Trash2, danger: true, onSelect: () => void attempt(async () => {
             await remove('agenda', study.pid, a.id)
             toast(t('Data esborrada.'), { action: { label: t('Desfés'), onClick: () => void put('agenda', study.pid, { id: a.id, title: a.title, date: a.date, code: a.code, shared: a.shared }) } })
